@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<title>Смены · график команды — декабрь 2026</title>
+<title>Смены · график 2/2/3 — декабрь 2026</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -14,7 +14,7 @@
   --line:#22325C; --line2:#31447C;
   --ink:#ECF1FF; --ink2:#A6B4DA; --ink3:#7D8FB8;
   --brand:#5B7CFF; --brand2:#8B5CF6;
-  --ok:#34D399; --warn:#FBBF24; --bad:#FB7185; --info:#60A5FA; --edit:#4ADE80; --vac:#F472B6;
+  --ok:#34D399; --warn:#FBBF24; --bad:#FB7185; --info:#60A5FA; --edit:#4ADE80; --vac:#F472B6; --steel:#94A3B8;
   --fd:'Unbounded',system-ui,sans-serif; --fb:'Manrope',system-ui,sans-serif; --fm:'JetBrains Mono',ui-monospace,monospace;
   --nw:236px; --dw:46px; --ch:40px;
   color-scheme:dark;
@@ -142,22 +142,23 @@ main{position:relative;z-index:1;max-width:1760px;margin:0 auto;padding:74px 20p
 .reset-link:hover{background:#60A5FA1a;text-decoration:underline}
 
 /* ---------- KPI ---------- */
-.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:14px}
-.kpi{position:relative;padding:14px 16px 13px;border-radius:16px;border:1px solid var(--line);overflow:hidden;
-  background:linear-gradient(180deg,#141F3D,#101B36);display:flex;gap:12px;align-items:flex-start;transition:.2s;
+.kpis{display:grid;grid-template-columns:repeat(7,1fr);gap:12px;margin-top:14px}
+.kpi{position:relative;padding:14px 15px 13px;border-radius:16px;border:1px solid var(--line);overflow:hidden;
+  background:linear-gradient(180deg,#141F3D,#101B36);display:flex;gap:11px;align-items:flex-start;transition:.2s;
   animation:rise .55s cubic-bezier(.2,.8,.2,1) both;--ac:var(--brand)}
-.kpi:nth-child(1){animation-delay:.16s}.kpi:nth-child(2){animation-delay:.22s;--ac:#38BDF8}
-.kpi:nth-child(3){animation-delay:.28s;--ac:#2DD4BF}.kpi:nth-child(4){animation-delay:.34s;--ac:#F472B6}
-.kpi:nth-child(5){animation-delay:.4s;--ac:#34D399}
-.kpi::before{content:"";position:absolute;top:0;left:16px;width:46px;height:3px;border-radius:0 0 4px 4px;
+.kpi:nth-child(1){animation-delay:.16s}.kpi:nth-child(2){animation-delay:.21s;--ac:#38BDF8}
+.kpi:nth-child(3){animation-delay:.26s;--ac:#2DD4BF}.kpi:nth-child(4){animation-delay:.31s;--ac:#F472B6}
+.kpi:nth-child(5){animation-delay:.36s;--ac:#94A3B8}.kpi:nth-child(6){animation-delay:.41s;--ac:#60A5FA}
+.kpi:nth-child(7){animation-delay:.46s;--ac:#34D399}
+.kpi::before{content:"";position:absolute;top:0;left:15px;width:44px;height:3px;border-radius:0 0 4px 4px;
   background:linear-gradient(90deg,var(--ac),transparent)}
 .kpi:hover{transform:translateY(-2px);border-color:var(--line2);box-shadow:0 10px 28px rgba(0,0,0,.35)}
-.k-ico{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;flex:none;color:var(--ac);
+.k-ico{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;flex:none;color:var(--ac);
   background:color-mix(in srgb,var(--ac) 13%,transparent);border:1px solid color-mix(in srgb,var(--ac) 32%,transparent)}
-.k-ico .ic{width:17px;height:17px}
-.k-label{font:700 10.5px var(--fb);letter-spacing:.09em;text-transform:uppercase;color:var(--ink2)}
-.k-val{font:700 25px/1.15 var(--fd);margin-top:3px;font-variant-numeric:tabular-nums}
-.k-sub{font:500 11px var(--fb);color:var(--ink3);margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.k-ico .ic{width:16px;height:16px}
+.k-label{font:700 10px var(--fb);letter-spacing:.09em;text-transform:uppercase;color:var(--ink2);white-space:nowrap}
+.k-val{font:700 24px/1.15 var(--fd);margin-top:3px;font-variant-numeric:tabular-nums}
+.k-sub{font:500 10.5px var(--fb);color:var(--ink3);margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .kpi.ok{--ac:#34D399}.kpi.warn{--ac:#FBBF24}.kpi.bad{--ac:#FB7185}
 .kpi.warn .k-val{color:var(--warn)}.kpi.bad .k-val{color:var(--bad)}.kpi.ok .k-val{color:var(--ok)}
 
@@ -168,7 +169,7 @@ main{position:relative;z-index:1;max-width:1760px;margin:0 auto;padding:74px 20p
 .b-ico{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;color:var(--warn);background:#FBBF241a;border:1px solid #FBBF2440;flex:none}
 .b-tx{flex:1;min-width:240px}
 .b-title{font:700 13.5px var(--fb);color:var(--warn);display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.b-text{font:500 12px/1.5 var(--fb);color:var(--ink2);margin-top:3px;max-width:760px}
+.b-text{font:500 12px/1.5 var(--fb);color:var(--ink2);margin-top:3px;max-width:780px}
 .b-side{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .confirmed{font:700 11px var(--fb);color:var(--edit);background:#4ADE8015;border:1px solid #4ADE8040;padding:4px 10px;border-radius:999px}
 .fc-tag{font:700 9px var(--fb);letter-spacing:.08em;text-transform:uppercase;color:var(--warn);background:#FBBF241c;border:1px solid #FBBF2450;padding:2px 7px;border-radius:999px;font-style:normal}
@@ -185,12 +186,14 @@ button.lg:hover{border-color:var(--brand);color:var(--ink)}
 .sw{width:16px;height:16px;border-radius:5px;display:grid;place-items:center;font:700 8.5px var(--fm);flex:none}
 .sw.vac-sw{background:repeating-linear-gradient(135deg,#F472B63a 0 4px,#F472B618 4px 8px);border:1px solid #F472B666;color:#F9A8D4}
 .sw.off-sw{background:#FFFFFF07;border:1px solid #FFFFFF14;color:var(--ink3)}
+.sw.offx-sw{background:#94A3B81c;border:1px solid #94A3B855;color:#B9C6DC;font-size:7px}
+.sw.swap-sw{background:#60A5FA18;border:1px solid #60A5FA55;color:var(--info);font-size:10px}
 .sw.fc-sw{background:transparent;border:1.5px dashed #FBBF2488;color:var(--warn)}
 .sw.ed-sw{background:#4ADE8018;border:1px solid #4ADE8055;position:relative}
 .sw.ed-sw::after{content:"";width:5px;height:5px;border-radius:50%;background:var(--edit);box-shadow:0 0 6px var(--edit)}
 .lg-hint{margin-left:auto;font:500 11px var(--fb);color:var(--ink3);white-space:nowrap}
 
-.grid-scroll{overflow:auto;max-height:min(660px,calc(100vh - 356px));min-height:300px;position:relative;overscroll-behavior:contain}
+.grid-scroll{overflow:auto;max-height:min(640px,calc(100vh - 392px));min-height:280px;position:relative;overscroll-behavior:contain}
 .grid-scroll::-webkit-scrollbar{width:12px;height:12px}
 .grid-scroll::-webkit-scrollbar-thumb{background:linear-gradient(135deg,#3D5AFE,#8B5CF6);border:3px solid #0B1428;border-radius:8px}
 .grid-scroll::-webkit-scrollbar-thumb:hover{background:linear-gradient(135deg,#5B7CFF,#A78BFA)}
@@ -229,9 +232,11 @@ th.drop-hint{box-shadow:inset 0 2px 0 var(--brand),1px 0 0 var(--line)!important
 .ava{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:700 10.5px var(--fb);flex:none}
 .emp-tx{min-width:0;display:flex;flex-direction:column;gap:1px}
 .nm{font:700 12.5px var(--fb);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:.15s;display:flex;align-items:center;gap:6px}
-.pt{font:700 9px var(--fm);font-style:normal;color:var(--ink3);border:1px solid var(--line2);border-radius:5px;padding:0 4px;flex:none}
+.pt{font:700 8.5px var(--fm);font-style:normal;color:var(--ink3);border:1px solid var(--line2);border-radius:5px;padding:0 4px;flex:none}
 .sub{font:500 10.5px var(--fb);color:var(--ink3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .vac-t{color:#F9A8D4;font-weight:700}
+.sw-t{color:var(--info);font-weight:700}
+.off-t{color:#B9C6DC;font-weight:700}
 
 .cell{position:relative;width:100%;height:var(--ch);display:flex;flex-direction:column;align-items:center;justify-content:center;
   gap:1px;border-radius:9px;border:1px solid transparent;background:transparent;color:var(--ink);cursor:pointer;
@@ -251,11 +256,16 @@ table.m-week .t-e{display:block}
 .cell.off .t-s{font-size:16px;line-height:1}
 .cell.off .t-f{font:600 10px var(--fb)}
 .cell.off:hover{border-color:var(--brand);color:var(--ink2)}
+.cell.offx{background:#94A3B81c;border-color:#94A3B855;color:#B9C6DC}
+.cell.offx .t-s{font:700 10px var(--fm);letter-spacing:.04em}
+.cell.offx .t-f{font:700 11px var(--fm)}
+.cell.offx:hover{box-shadow:0 4px 16px #94A3B840;filter:brightness(1.18);transform:translateY(-1px)}
 .cell.nod{border:1px dashed #FFFFFF18;color:var(--ink3)}
 .cell.nod .t-f{font:600 9.5px var(--fb)}
 .cell.fc{border-style:dashed;filter:saturate(.82)}
 .cell.fc:hover{filter:saturate(1) brightness(1.14)}
 .cell.edited::after{content:"";position:absolute;top:4px;right:4px;width:5px;height:5px;border-radius:50%;background:var(--edit);box-shadow:0 0 7px var(--edit)}
+.cell.swap::after{content:"⇄";position:absolute;top:1px;right:4px;font:700 10px var(--fb);color:var(--info);text-shadow:0 0 8px #60A5FA99}
 .cell.dim{opacity:.16;filter:grayscale(.7)}
 .cell.dim:hover{opacity:.85;filter:none}
 
@@ -287,7 +297,7 @@ tr.anim{animation:rowin .45s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(
 /* ---------- drawer ---------- */
 .scrim{position:fixed;inset:0;z-index:65;background:rgba(4,8,18,.6);backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:.28s}
 .scrim.show{opacity:1;pointer-events:auto}
-.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100vw);z-index:70;background:rgba(13,22,45,.97);
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(430px,100vw);z-index:70;background:rgba(13,22,45,.97);
   backdrop-filter:blur(18px);border-left:1px solid var(--line2);transform:translateX(105%);transition:transform .34s cubic-bezier(.22,.9,.24,1);
   overflow-y:auto;box-shadow:-30px 0 70px rgba(0,0,0,.5)}
 .drawer.open{transform:none}
@@ -301,8 +311,18 @@ tr.anim{animation:rowin .45s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(
 .badge{font:700 10.5px var(--fb);color:var(--ink2);border:1px solid var(--line2);background:var(--surf2);padding:4px 10px;border-radius:999px}
 .badge-fc{color:var(--warn);border-color:#FBBF2450;background:#FBBF2412}
 .badge-ed{color:var(--edit);border-color:#4ADE8050;background:#4ADE8012}
+.badge-swap{color:var(--info);border-color:#60A5FA50;background:#60A5FA12}
+.badge-off{color:#B9C6DC;border-color:#94A3B850;background:#94A3B812}
 .badge-today{color:#fff;border-color:transparent;background:linear-gradient(135deg,#5B7CFF,#8B5CF6)}
 .d-pattern{font:500 12px/1.55 var(--fb);color:var(--ink2);margin-top:10px;padding:10px 12px;border-radius:12px;background:var(--surf2);border:1px solid var(--line)}
+.cycle{display:flex;gap:4px;margin-top:10px}
+.cy{flex:1;height:36px;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
+  border:1px solid var(--line);background:#FFFFFF06;color:var(--ink3)}
+.cy b{font:700 10px var(--fm);line-height:1}
+.cy small{font:600 7.5px var(--fb);line-height:1;opacity:.8}
+.cy.work{background:var(--hb);border-color:var(--hd);color:var(--h)}
+.cy.now{outline:2px solid var(--brand);outline-offset:1px}
+.cy-cap{font:500 10.5px var(--fb);color:var(--ink3);margin-top:6px}
 .d-sec{font:700 11px var(--fb);letter-spacing:.1em;text-transform:uppercase;color:var(--ink3);margin:18px 0 8px}
 .d-cal{border:1px solid var(--line);border-radius:14px;padding:10px;background:var(--surf)}
 .mc-w{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-bottom:4px}
@@ -313,11 +333,14 @@ tr.anim{animation:rowin .45s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(
 .mc-d i{font:600 8.5px var(--fb);font-style:normal;opacity:.75;line-height:1}
 .mc-d b{font:700 11px var(--fm);line-height:1.2}
 .mc-d.mc-off{background:#FFFFFF05;border-color:#FFFFFF0C;color:var(--ink3)}
+.mc-d.mc-offx{background:#94A3B81c;border-color:#94A3B855;color:#B9C6DC}
+.mc-d.mc-offx b{font-size:8px}
 .mc-d.mc-vac{background:repeating-linear-gradient(135deg,#F472B630 0 4px,#F472B614 4px 8px);border-color:#F472B655;color:#F9A8D4}
 .mc-d.mc-nod{border:1px dashed #FFFFFF18;color:var(--ink3)}
 .mc-d.mc-fc{border-style:dashed}
 .mc-d.mc-today{outline:2px solid var(--brand);outline-offset:1px}
 .mc-d.mc-ed::after{content:"";position:absolute;top:3px;right:3px;width:4px;height:4px;border-radius:50%;background:var(--edit)}
+.mc-d.mc-sw::after{content:"⇄";position:absolute;top:1px;right:3px;font:700 8px var(--fb);color:var(--info)}
 .mc-b{visibility:hidden}
 .d-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .stat{border:1px solid var(--line);border-radius:12px;padding:9px 11px;background:var(--surf)}
@@ -327,13 +350,20 @@ tr.anim{animation:rowin .45s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(
 .shift-row{display:flex;align-items:center;gap:8px;padding:8px 11px;border-radius:11px;border:1px solid var(--line);background:var(--surf)}
 .sr-date{font:600 12px var(--fb);color:var(--ink2);flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .sr-time{font:700 11px var(--fm);padding:3px 9px;border-radius:999px;flex:none}
+.d-ev{display:flex;align-items:center;gap:9px;padding:8px 11px;border-radius:11px;border:1px solid var(--line);background:var(--surf)}
+.ev-ico{width:26px;height:26px;border-radius:8px;display:grid;place-items:center;flex:none;font:700 12px var(--fb)}
+.ev-ico.sw{color:var(--info);background:#60A5FA16;border:1px solid #60A5FA40}
+.ev-ico.of{color:#B9C6DC;background:#94A3B816;border:1px solid #94A3B840;font:700 8px var(--fm)}
+.ev-tx{flex:1;min-width:0;font:600 11.5px/1.4 var(--fb);color:var(--ink2)}
+.ev-tx b{color:var(--ink)}
+.ev-date{font:700 11px var(--fm);color:var(--ink3);flex:none}
 .d-vac{padding:10px 12px;border-radius:12px;background:#F472B610;border:1px solid #F472B638;font:600 12px/1.6 var(--fb);color:#F9A8D4}
 .d-vac.none{background:var(--surf2);border-color:var(--line);color:var(--ink3)}
 .d-actions{display:flex;gap:8px;margin-top:20px}
 .d-actions .btn{flex:1;justify-content:center}
 
 /* ---------- popovers ---------- */
-.pop{position:fixed;z-index:80;width:250px;padding:12px;border-radius:14px;border:1px solid var(--line2);
+.pop{position:fixed;z-index:80;width:262px;padding:12px;border-radius:14px;border:1px solid var(--line2);
   background:rgba(19,31,62,.97);backdrop-filter:blur(16px);box-shadow:0 18px 50px rgba(0,0,0,.55);
   opacity:0;transform:scale(.96) translateY(4px);pointer-events:none;transition:.15s cubic-bezier(.2,.8,.2,1)}
 .pop.open{opacity:1;transform:none;pointer-events:auto}
@@ -348,9 +378,20 @@ tr.anim{animation:rowin .45s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(
 .p-btn:hover{border-color:var(--brand);color:var(--ink)}
 .p-btn.cur{border-color:var(--brand);background:#5B7CFF22;color:var(--ink)}
 .p-btn.vac-btn:hover{border-color:var(--vac);color:#F9A8D4}
+.p-btn.off-btn:hover{border-color:var(--steel);color:#B9C6DC}
+.p-btn.off-btn.cur{border-color:var(--steel);background:#94A3B822;color:#B9C6DC}
+.p-swapbtn{width:100%;margin-top:6px;height:32px;border-radius:9px;border:1px solid #60A5FA55;background:#60A5FA12;color:var(--info);font:700 11.5px var(--fb);cursor:pointer;transition:.14s}
+.p-swapbtn:hover{background:#60A5FA24;box-shadow:0 0 0 3px #60A5FA1a}
 .p-reset{width:100%;margin-top:8px;height:30px;border-radius:9px;border:1px dashed var(--line2);background:transparent;color:var(--info);font:600 11px var(--fb);cursor:pointer}
 .p-reset:hover{background:#60A5FA12}
 .p-hint{font:500 10px/1.5 var(--fb);color:var(--ink3);margin-top:8px}
+.p-swap label{display:block;font:700 10px var(--fb);letter-spacing:.06em;text-transform:uppercase;color:var(--ink3);margin:8px 0 4px}
+.p-sel{width:100%;appearance:none;-webkit-appearance:none;padding:7px 26px 7px 10px;border-radius:9px;border:1px solid var(--line2);
+  background:var(--surf2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23A6B4DA' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 8px center;
+  color:var(--ink);font:600 12px var(--fb);cursor:pointer}
+.p-sel:focus{outline:none;border-color:var(--brand)}
+.p-actions{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:12px}
+.p-actions .btn{justify-content:center;padding:7px 8px;font-size:12px}
 .views-pop{width:284px}
 .v-row{display:flex;gap:6px;margin:8px 0 10px}
 .v-row input{flex:1;min-width:0;padding:7px 10px;border-radius:9px;border:1px solid var(--line2);background:var(--surf2);color:var(--ink);font:500 12px var(--fb)}
@@ -367,13 +408,13 @@ tr.anim{animation:rowin .45s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(
 .count-badge{min-width:17px;height:17px;border-radius:999px;background:linear-gradient(135deg,#5B7CFF,#8B5CF6);color:#fff;font:700 10px var(--fb);display:grid;place-items:center;padding:0 5px}
 
 /* ---------- tooltip / toasts ---------- */
-.tooltip{position:fixed;z-index:95;pointer-events:none;max-width:270px;padding:8px 11px;border-radius:10px;
+.tooltip{position:fixed;z-index:95;pointer-events:none;max-width:280px;padding:8px 11px;border-radius:10px;
   border:1px solid var(--line2);background:rgba(10,18,38,.97);box-shadow:0 12px 34px rgba(0,0,0,.5);
   opacity:0;transition:opacity .12s;font:500 11.5px/1.5 var(--fb);color:var(--ink2)}
 .tooltip.show{opacity:1}
 .tt-title{font:700 12px var(--fb);color:var(--ink)}
 .tt-badges{display:flex;gap:5px;margin-top:5px;flex-wrap:wrap}
-.toasts{position:fixed;left:18px;bottom:18px;z-index:90;display:flex;flex-direction:column;gap:8px;max-width:min(380px,calc(100vw - 36px))}
+.toasts{position:fixed;left:18px;bottom:18px;z-index:90;display:flex;flex-direction:column;gap:8px;max-width:min(390px,calc(100vw - 36px))}
 .toast{position:relative;display:flex;align-items:center;gap:10px;padding:11px 13px;border-radius:13px;overflow:hidden;
   border:1px solid var(--line2);background:rgba(17,28,56,.97);backdrop-filter:blur(12px);box-shadow:0 14px 40px rgba(0,0,0,.5);
   animation:tin .3s cubic-bezier(.2,.8,.2,1) both}
@@ -396,7 +437,12 @@ tr.anim{animation:rowin .45s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(
 noscript{display:block;padding:100px 20px;text-align:center;color:var(--ink2);font:600 15px var(--fb)}
 
 /* ---------- responsive ---------- */
-@media (max-width:1240px){.kpis{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:1500px){.kpis{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:1000px){
+  .kpis{grid-template-columns:1fr 1fr;gap:8px}
+  .kpi:last-child{grid-column:span 2}
+  .k-val{font-size:20px}
+}
 @media (max-width:900px){
   .controls{position:static}
   .logo-s,.team-p{display:none}
@@ -411,9 +457,6 @@ noscript{display:block;padding:100px 20px;text-align:center;color:var(--ink2);fo
 @media (max-width:700px){
   main{padding:70px 10px 24px}
   .topbar{padding:0 12px}
-  .kpis{grid-template-columns:1fr 1fr;gap:8px}
-  .kpi:last-child{grid-column:span 2}
-  .k-val{font-size:20px}
   .search{flex:1}.search input{width:100%}
   :root{--nw:158px;--dw:40px}
   table.m-week{--dw:80px}table.m-fort{--dw:60px}
@@ -421,7 +464,6 @@ noscript{display:block;padding:100px 20px;text-align:center;color:var(--ink2);fo
   .grip{display:none}
   .ava{width:26px;height:26px;font-size:9px}
   .toasts{left:10px;bottom:10px}
-  .today-short{display:inline}
 }
 @media (hover:none){.grip{display:none}}
 @media (prefers-reduced-motion:reduce){
@@ -444,7 +486,7 @@ noscript{display:block;padding:100px 20px;text-align:center;color:var(--ink2);fo
     </svg>
     <div>
       <div class="logo-t">СМЕНЫ</div>
-      <div class="logo-s">график команды · клиентский сервис</div>
+      <div class="logo-s">график 2/2/3 · клиентский сервис</div>
     </div>
   </div>
   <div class="spacer"></div>
@@ -475,7 +517,7 @@ noscript{display:block;padding:100px 20px;text-align:center;color:var(--ink2);fo
         <option value="name">По имени</option>
         <option value="shifts">Больше смен</option>
         <option value="start">Раньше начало</option>
-        <option value="pattern">Сначала 2/2</option>
+        <option value="phase">По фазе цикла</option>
         <option value="custom">Свой порядок</option>
       </select>
       <div class="stepper" title="Норма людей на смене в день">
@@ -487,7 +529,7 @@ noscript{display:block;padding:100px 20px;text-align:center;color:var(--ink2);fo
       <span class="sw-wrap"><button class="switch" id="covSwitch" role="switch" aria-checked="true" aria-label="Показывать покрытие"></button>Покрытие</span>
       <button class="btn btn-ghost" id="viewsBtn" title="Сохранённые виды"><span class="ic" data-ic="bookmark"></span>Виды<span class="count-badge" id="viewsCount" hidden>0</span></button>
       <button class="btn btn-primary" id="exportBtn"><span class="ic" data-ic="download"></span>CSV</button>
-      <button class="btn btn-ghost" id="resetEdits" hidden title="Сбросить все ручные правки"><span class="ic" data-ic="undo"></span><span id="editsLabel">Правки: 0</span></button>
+      <button class="btn btn-ghost" id="resetEdits" hidden title="Сбросить все ручные правки, замены и off"><span class="ic" data-ic="undo"></span><span id="editsLabel">Правки: 0</span></button>
     </div>
   </section>
 
@@ -500,6 +542,8 @@ noscript{display:block;padding:100px 20px;text-align:center;color:var(--ink2);fo
     <div class="kpi"><div class="k-ico"><span class="ic" data-ic="cal"></span></div><div style="min-width:0"><div class="k-label">Смены</div><div class="k-val" id="kShift">0</div><div class="k-sub" id="sShift"></div></div></div>
     <div class="kpi"><div class="k-ico"><span class="ic" data-ic="clock"></span></div><div style="min-width:0"><div class="k-label">Часы плана</div><div class="k-val" id="kHour">0</div><div class="k-sub" id="sHour">по 8 ч за смену</div></div></div>
     <div class="kpi"><div class="k-ico"><span class="ic" data-ic="sun"></span></div><div style="min-width:0"><div class="k-label">Отпуск, дней</div><div class="k-val" id="kVac">0</div><div class="k-sub" id="sVac"></div></div></div>
+    <div class="kpi"><div class="k-ico"><span class="ic" data-ic="moon"></span></div><div style="min-width:0"><div class="k-label">Off, дней</div><div class="k-val" id="kOff">0</div><div class="k-sub" id="sOff"></div></div></div>
+    <div class="kpi"><div class="k-ico"><span class="ic" data-ic="swap"></span></div><div style="min-width:0"><div class="k-label">Замены</div><div class="k-val" id="kSwap">0</div><div class="k-sub" id="sSwap">разовых подмен</div></div></div>
     <div class="kpi" id="cardMin"><div class="k-ico"><span class="ic" data-ic="gauge"></span></div><div style="min-width:0"><div class="k-label">Мин. на смене</div><div class="k-val" id="kMin">0</div><div class="k-sub" id="sMin"></div></div></div>
   </section>
 
@@ -514,7 +558,7 @@ noscript{display:block;padding:100px 20px;text-align:center;color:var(--ink2);fo
     </div>
     <div class="gridfoot">
       <div class="foot-left">
-        <span><b>Цифра в ячейке — час начала смены.</b> Смена = 9 ч (8 ч работы + 1 ч перерыва).</span>
+        <span><b>Цифра в ячейке — час начала смены.</b> Цикл 2/2/3: 2 смены · 2 выходных · 3 смены · 2 выходных. Смена = 9 ч (8 ч работы + 1 ч перерыва).</span>
         <span id="footInsight"></span>
       </div>
       <div class="foot-right">
@@ -549,21 +593,24 @@ const END_T={7:16,8:17,9:18,10:19,11:20,13:22};
 const MLIST=[[2026,9],[2026,10],[2026,11],[2027,0],[2027,1],[2027,2]];
 const FILLED=new Set(['2026-9','2026-10','2026-11']);
 const TODAY=new Date(2026,11,9), TY=2026, TM=11, TD=9;
+/* цикл 2/2/3 — 9 дней: позиции 0,1 и 4,5,6 — рабочие; 2,3 и 7,8 — выходные */
+const CYCLE_LEN=9, WORK_POS=new Set([0,1,4,5,6]);
 
 const EMPS=[
- {id:'zaharova',    name:'Захарова Виктория',    short:'Захарова В.',    role:'Оператор',        type:'2/2', off:0, start:8},
- {id:'emelina',     name:'Емелина Елена',        short:'Емелина Е.',     role:'Оператор',        type:'2/2', off:1, start:9},
- {id:'vinogradov',  name:'Виноградов Владислав', short:'Виноградов В.',  role:'Старший смены',   type:'5/2', off:0, start:10},
- {id:'saveliev',    name:'Савельев Алексей',     short:'Савельев А.',    role:'Специалист',      type:'5/2', off:0, start:13},
- {id:'baryshnikova',name:'Барышникова Вероника', short:'Барышникова В.', role:'Специалист',      type:'5/2', off:0, start:13},
- {id:'starikova',   name:'Старикова Дарья',      short:'Старикова Д.',   role:'Оператор',        type:'2/2', off:2, start:10},
- {id:'krasnova',    name:'Краснова Ольга',       short:'Краснова О.',    role:'Оператор',        type:'2/2', off:3, start:7},
- {id:'baklushina',  name:'Баклушина Александра', short:'Баклушина А.',   role:'Специалист',      type:'5/2', off:0, start:13},
- {id:'arhipova',    name:'Архипова Екатерина',   short:'Архипова Е.',    role:'Оператор',        type:'2/2', off:0, start:9},
- {id:'andronova',   name:'Андронова Мария',      short:'Андронова М.',   role:'Специалист',      type:'5/2', off:0, start:13},
- {id:'grishina',    name:'Гришина Александра',   short:'Гришина А.',     role:'Оператор',        type:'2/2', off:1, start:11},
- {id:'morozova',    name:'Морозова Анастасия',   short:'Морозова А.',    role:'Оператор',        type:'2/2', off:2, start:9}
+ {id:'zaharova',    name:'Захарова Виктория',    short:'Захарова В.',    role:'Оператор',      phase:0, start:8},
+ {id:'emelina',     name:'Емелина Елена',        short:'Емелина Е.',     role:'Оператор',      phase:8, start:9},
+ {id:'vinogradov',  name:'Виноградов Владислав', short:'Виноградов В.',  role:'Старший смены', phase:1, start:10},
+ {id:'saveliev',    name:'Савельев Алексей',     short:'Савельев А.',    role:'Специалист',    phase:2, start:13},
+ {id:'baryshnikova',name:'Барышникова Вероника', short:'Барышникова В.', role:'Специалист',    phase:3, start:13},
+ {id:'starikova',   name:'Старикова Дарья',      short:'Старикова Д.',   role:'Оператор',      phase:4, start:10},
+ {id:'krasnova',    name:'Краснова Ольга',       short:'Краснова О.',    role:'Оператор',      phase:5, start:7},
+ {id:'baklushina',  name:'Баклушина Александра', short:'Баклушина А.',   role:'Специалист',    phase:6, start:13},
+ {id:'arhipova',    name:'Архипова Екатерина',   short:'Архипова Е.',    role:'Оператор',      phase:7, start:9},
+ {id:'andronova',   name:'Андронова Мария',      short:'Андронова М.',   role:'Специалист',    phase:0, start:13},
+ {id:'grishina',    name:'Гришина Александра',   short:'Гришина А.',     role:'Оператор',      phase:1, start:11},
+ {id:'morozova',    name:'Морозова Анастасия',   short:'Морозова А.',    role:'Оператор',      phase:2, start:9}
 ];
+EMPS.forEach(e=>e.type='2/2/3');
 const EBI={}; EMPS.forEach(e=>EBI[e.id]=e);
 const VAC=[
  {emp:'starikova',   from:'2026-11-02', to:'2026-11-12'},
@@ -571,12 +618,19 @@ const VAC=[
  {emp:'grishina',    from:'2026-11-05', to:'2026-11-09'},
  {emp:'morozova',    from:'2026-11-03', to:'2026-11-06'}
 ];
+/* seeded правки: разовые замены (пары), off-дни и точечные изменения часов */
 const SEED_EDITS={
- 'saveliev|2026-11-12':{v:10,seed:true},
- 'baklushina|2026-11-13':{v:11,seed:true},
+ 'krasnova|2026-12-12':{v:9, swap:{for:'emelina'},   seed:true},
+ 'emelina|2026-12-12': {v:'off', swap:{by:'krasnova'}, seed:true},
+ 'arhipova|2026-11-21':{v:10,swap:{for:'starikova'},  seed:true},
+ 'starikova|2026-11-21':{v:'off',swap:{by:'arhipova'},seed:true},
+ 'zaharova|2026-12-20':{v:13,swap:{for:'saveliev'},   seed:true},
+ 'saveliev|2026-12-20':{v:'off',swap:{by:'zaharova'}, seed:true},
+ 'morozova|2026-12-24':{v:'off',seed:true},
+ 'vinogradov|2026-11-10':{v:'off',seed:true},
+ 'emelina|2026-12-27':{v:8, seed:true},
  'andronova|2026-11-13':{v:10,seed:true},
- 'emelina|2026-12-20':{v:8,seed:true},
- 'morozova|2026-12-27':{v:9,seed:true}
+ 'baklushina|2026-12-05':{v:13,seed:true}
 };
 
 /* ================= UTILS ================= */
@@ -586,7 +640,7 @@ const dim=(y,m)=>new Date(y,m+1,0).getDate();
 const mkey=(y,m)=>y+'-'+m;
 const fiso=(y,m,d)=>y+'-'+pad(m+1)+'-'+pad(d);
 const wdI=(y,m,d)=>(new Date(y,m,d).getDay()+6)%7;
-const cyc=(y,m,d)=>{const n=Math.round((Date.UTC(y,m,d,12)-Date.UTC(2026,0,1,12))/864e5);return((n%4)+4)%4;};
+const cyc=(y,m,d)=>{const n=Math.round((Date.UTC(y,m,d,12)-Date.UTC(2026,0,1,12))/864e5);return((n%CYCLE_LEN)+CYCLE_LEN)%CYCLE_LEN;};
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const initials=n=>n.split(' ').map(w=>w[0]).join('').slice(0,2);
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -594,11 +648,8 @@ const canHover=matchMedia('(hover: hover)').matches;
 const canDrag=matchMedia('(hover: hover) and (pointer: fine)').matches;
 const isToday=(y,m,d)=>y===TY&&m===TM&&d===TD;
 
-function pval(e,y,m,d){
-  if(e.type==='5/2') return wdI(y,m,d)<5?e.start:null;
-  const p=((cyc(y,m,d)-e.off)%4+4)%4;
-  return p<2?e.start:null;
-}
+function cyclePos(e,y,m,d){return((cyc(y,m,d)-e.phase)%CYCLE_LEN+CYCLE_LEN)%CYCLE_LEN;}
+function pval(e,y,m,d){return WORK_POS.has(cyclePos(e,y,m,d))?e.start:null;}
 function vacOn(id,y,m,d){const s=fiso(y,m,d);return VAC.some(v=>v.emp===id&&s>=v.from&&s<=v.to);}
 
 /* base data for filled months */
@@ -611,7 +662,7 @@ MLIST.forEach(([y,m])=>{ if(!FILLED.has(mkey(y,m)))return;
 });
 
 /* ================= STORAGE ================= */
-const KEY='smeny-dash-v1';
+const KEY='smeny-dash-v2';
 let overrides={...SEED_EDITS}, views=[], prefs={norm:6,coverage:true,forecast:true}, customOrder=EMPS.map(e=>e.id);
 try{
   const raw=localStorage.getItem(KEY);
@@ -633,13 +684,13 @@ const anims=new Map();
 
 function cellInfo(e,y,m,d){
   const key=e.id+'|'+fiso(y,m,d);
-  if(key in overrides) return {v:overrides[key].v,edited:true};
+  if(key in overrides){const en=overrides[key];return{v:en.v,edited:!en.swap,swap:en.swap||null};}
   if(FILLED.has(mkey(y,m))) return {v:(key in BASE)?BASE[key]:null};
   if(prefs.forecast) return {v:pval(e,y,m,d),forecast:true};
   return {v:undefined,nodata:true};
 }
 const baseVal=(e,y,m,d)=>FILLED.has(mkey(y,m))?((e.id+'|'+fiso(y,m,d) in BASE)?BASE[e.id+'|'+fiso(y,m,d)]:null):pval(e,y,m,d);
-function labelOf(v){if(typeof v==='number')return v+':00';if(v==='v')return'отпуск';if(v===null)return'выходной';return'нет данных';}
+function labelOf(v){if(typeof v==='number')return v+':00';if(v==='v')return'отпуск';if(v==='off')return'off (доп. выходной)';if(v===null)return'выходной по циклу';return'нет данных';}
 
 /* windows */
 function weeksOf(y,m){const D=dim(y,m),r=[];let s=1;while(s<=D){const e=Math.min(s+6-wdI(y,m,s),D);r.push([s,e]);s=e+1;}return r;}
@@ -657,9 +708,14 @@ const modeLabel=m=>m==='week'?'Неделя':m==='fort'?'2 недели':'Мес
 
 function matchSearch(e){if(!state.search)return true;const q=state.search.toLowerCase();return e.name.toLowerCase().includes(q)||e.role.toLowerCase().includes(q);}
 function statsFor(e,y,m,days){
-  let shifts=0,vac=0,early=0,late=0;
-  days.forEach(d=>{const v=cellInfo(e,y,m,d).v;if(typeof v==='number'){shifts++;if(v<=8)early++;if(v>=13)late++;}else if(v==='v')vac++;});
-  return{shifts,hours:shifts*8,vac,early,late};
+  let shifts=0,vac=0,early=0,late=0,off=0,swaps=0;
+  days.forEach(d=>{const inf=cellInfo(e,y,m,d),v=inf.v;
+    if(typeof v==='number'){shifts++;if(v<=8)early++;if(v>=13)late++;}
+    else if(v==='v')vac++;
+    else if(v==='off')off++;
+    if(inf.swap&&inf.swap.for)swaps++;
+  });
+  return{shifts,hours:shifts*8,vac,early,late,off,swaps};
 }
 function computeView(){
   const days=visDays();
@@ -670,11 +726,15 @@ function computeView(){
     name:byName,
     shifts:(a,b)=>stats[b.id].shifts-stats[a.id].shifts||byName(a,b),
     start:(a,b)=>a.start-b.start||byName(a,b),
-    pattern:(a,b)=>(a.type==='2/2'?0:1)-(b.type==='2/2'?0:1)||byName(a,b),
+    phase:(a,b)=>a.phase-b.phase||byName(a,b),
     custom:(a,b)=>customOrder.indexOf(a.id)-customOrder.indexOf(b.id)
   };
   list=list.slice().sort(cmp[state.sort]||byName);
-  const cov=days.map(d=>{let n=0,early=0,late=0;list.forEach(e=>{const v=cellInfo(e,state.y,state.m,d).v;if(typeof v==='number'){n++;if(v<=8)early++;if(v>=13)late++;}});return{d,n,early,late};});
+  const cov=days.map(d=>{let n=0,early=0,late=0,swaps=0;
+    list.forEach(e=>{const inf=cellInfo(e,state.y,state.m,d);
+      if(typeof inf.v==='number'){n++;if(inf.v<=8)early++;if(inf.v>=13)late++;}
+      if(inf.swap&&inf.swap.for)swaps++;});
+    return{d,n,early,late,swaps};});
   return{days,list,stats,cov};
 }
 
@@ -686,6 +746,8 @@ const IC={
  cal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/>',
  clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
  sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+ moon:'<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>',
+ swap:'<path d="M8 3 4 7l4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/>',
  gauge:'<path d="M4 14a8 8 0 0 1 16 0"/><path d="M12 14l4-4"/><path d="M3 18h18"/>',
  search:'<circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/>',
  download:'<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/>',
@@ -773,7 +835,7 @@ function renderChips(){
   h+='<button class="chip chip-all'+(all?' on':'')+'" data-all="1"><span class="ic" style="width:13px;height:13px">'+ic('users')+'</span>Все</button>';
   h+=EMPS.map(e=>{
     const on=state.empSet.has(e.id), gh=state.search&&!matchSearch(e);
-    return '<button class="chip'+(on?' on':'')+(gh?' ghosted':'')+'" data-emp="'+e.id+'" aria-pressed="'+on+'" title="'+esc(e.name)+' · '+e.role+'">'+
+    return '<button class="chip'+(on?' on':'')+(gh?' ghosted':'')+'" data-emp="'+e.id+'" aria-pressed="'+on+'" title="'+esc(e.name)+' · '+e.role+' · фаза '+(e.phase+1)+'">'+
       '<span class="dot hued s'+e.start+'">'+initials(e.name)+'</span>'+e.short+'</button>';
   }).join('');
   if(filtersOn)h+='<button class="reset-link" data-rf="1">Сбросить фильтры</button>';
@@ -782,12 +844,15 @@ function renderChips(){
 
 function renderKPIs(){
   const{list,stats,cov,days}=lastView;
-  let sh=0,hr=0,vc=0,vp=0;
-  list.forEach(e=>{const s=stats[e.id];sh+=s.shifts;hr+=s.hours;vc+=s.vac;if(s.vac>0)vp++;});
+  let sh=0,hr=0,vc=0,vp=0,off=0,offSwap=0,swaps=0;
+  list.forEach(e=>{const s=stats[e.id];sh+=s.shifts;hr+=s.hours;vc+=s.vac;if(s.vac>0)vp++;off+=s.off;swaps+=s.swaps;});
+  days.forEach(d=>list.forEach(e=>{const inf=cellInfo(e,state.y,state.m,d);if(inf.v==='off'&&inf.swap)offSwap++;}));
   countUp($('kEmp'),list.length);$('sEmp').textContent='из '+EMPS.length+' в команде';
   countUp($('kShift'),sh);$('sShift').textContent=winLabel();
   countUp($('kHour'),hr);
   countUp($('kVac'),vc);$('sVac').textContent=vp?vp+' с отпуском':'в периоде нет отпуска';
+  countUp($('kOff'),off);$('sOff').textContent=offSwap?'из них '+offSwap+' по замене':'доп. выходные (отгулы)';
+  countUp($('kSwap'),swaps);
   const card=$('cardMin');card.classList.remove('ok','warn','bad');
   if(!list.length){$('kMin').textContent='—';$('kMin').dataset.v=0;$('sMin').textContent='выберите сотрудников';return;}
   let mn=Infinity,md=days[0];
@@ -807,8 +872,8 @@ function renderBanner(){
    '<div class="b-tx"><div class="b-title">Прогноз · '+MN[state.m]+' '+state.y+
    (confirmed?'<span class="confirmed">Подтверждено вручную: '+confirmed+'</span>':'')+'</div>'+
    '<div class="b-text">'+(prefs.forecast
-     ?'Табель за этот месяц ещё не заполнен. План рассчитан по привычным графикам сотрудников (2/2 и 5/2) и их часам начала смены. Кликните по ячейке, чтобы подтвердить или скорректировать смену — правки отмечаются зелёной точкой.'
-     :'Табель за этот месяц пуст. Включите прогноз, чтобы увидеть план по графикам 2/2 и 5/2, или заполните смены вручную — клик по любой ячейке.')+'</div></div>'+
+     ?'Табель за этот месяц ещё не заполнен. План рассчитан по циклу 2/2/3 (2 смены → 2 выходных → 3 смены → 2 выходных) с фазой и часом начала каждого сотрудника. Кликните по ячейке, чтобы подтвердить смену, поставить off, отпуск или оформить разовую замену.'
+     :'Табель за этот месяц пуст. Включите прогноз, чтобы увидеть план по циклу 2/2/3, или заполните дни вручную — клик по любой ячейке.')+'</div></div>'+
    '<div class="b-side"><span class="sw-wrap"><button class="switch" role="switch" data-bact="forecast" aria-checked="'+prefs.forecast+'" aria-label="Показывать прогноз"></button>Показывать прогноз</span></div>';
 }
 
@@ -819,15 +884,25 @@ function cellHTML(e,d){
   if(typeof inf.v==='number'){cls.push('hued','s'+inf.v);
     inner='<span class="t-s">'+inf.v+'</span><span class="t-f">'+inf.v+':00</span><span class="t-e">до '+END_T[inf.v]+':00</span>';}
   else if(inf.v==='v'){cls.push('vac');inner='<span class="t-s">отп</span><span class="t-f">отпуск</span>';}
+  else if(inf.v==='off'){cls.push('offx');inner='<span class="t-s">off</span><span class="t-f">off</span>';}
   else if(inf.v===null){cls.push('off');inner='<span class="t-s">·</span><span class="t-f">выходной</span>';}
   else{cls.push('nod');inner='<span class="t-s">—</span><span class="t-f">нет данных</span>';}
-  if(inf.edited)cls.push('edited');
+  if(inf.swap)cls.push('swap');
+  else if(inf.edited)cls.push('edited');
   if(inf.forecast)cls.push('fc');
   if(state.highlight!=null){
-    const match=state.highlight==='off'?inf.v===null:inf.v===state.highlight;
+    const h=state.highlight;let match;
+    if(h==='swap')match=!!inf.swap;
+    else if(h==='offx')match=inf.v==='off';
+    else if(h==='off')match=inf.v===null;
+    else if(h==='v')match=inf.v==='v';
+    else match=inf.v===h;
     if(!match)cls.push('dim');
   }
-  const aria=e.name+', '+d+' '+MGEN[state.m]+': '+labelOf(inf.v)+(inf.forecast?' (прогноз)':'')+(inf.edited?' (изменено)':'');
+  let aria=e.name+', '+d+' '+MGEN[state.m]+': '+labelOf(inf.v);
+  if(inf.swap&&inf.swap.for)aria+=' — замена за '+EBI[inf.swap.for].short;
+  if(inf.swap&&inf.swap.by)aria+=' — смена передана '+EBI[inf.swap.by].short;
+  if(inf.forecast)aria+=' (прогноз)';
   return '<td class="'+(we?'wecol':'')+(td?' todaycol':'')+'"><button class="'+cls.join(' ')+'" data-emp="'+e.id+'" data-d="'+d+'" aria-label="'+esc(aria)+'">'+inner+'</button></td>';
 }
 
@@ -854,8 +929,9 @@ function renderGrid(){
         '<button class="emp-btn" data-emp="'+e.id+'" title="Открыть карточку: '+esc(e.name)+'">'+
         '<span class="ava hued s'+e.start+'">'+initials(e.name)+'</span>'+
         '<span class="emp-tx"><span class="nm">'+e.name+'<em class="pt">'+e.type+'</em></span>'+
-        '<span class="sub">с '+e.start+':00 · '+st.shifts+' см<span class="sub-x"> · '+st.hours+' ч</span>'+(st.vac?' · <b class="vac-t">'+st.vac+' отп</b>':'')+'</span></span>'+
-        '</button></div></th>'+days.map(d=>cellHTML(e,d)).join('')+'</tr>';
+        '<span class="sub">с '+e.start+':00 · '+st.shifts+' см<span class="sub-x"> · '+st.hours+' ч</span>'+
+        (st.swaps?' · <b class="sw-t">⇄'+st.swaps+'</b>':'')+(st.off?' · <b class="off-t">off '+st.off+'</b>':'')+(st.vac?' · <b class="vac-t">'+st.vac+' отп</b>':'')+
+        '</span></span></button></div></th>'+days.map(d=>cellHTML(e,d)).join('')+'</tr>';
     });
   }
   h+='</tbody>';
@@ -877,31 +953,34 @@ function renderGrid(){
 
 function renderLegend(){
   document.querySelectorAll('#legendRow [data-h]').forEach(b=>{
-    const v=b.dataset.h==='off'?'off':b.dataset.h==='v'?'v':+b.dataset.h;
+    const raw=b.dataset.h;
+    const v=(raw==='off'||raw==='offx'||raw==='v'||raw==='swap')?raw:+raw;
     const on=state.highlight===v;
     b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);
   });
 }
 function buildLegend(){
   let h=TIMES.map(t=>'<button class="lg" data-h="'+t+'" title="Начало в '+t+':00, до '+END_T[t]+':00 — клик подсветит все такие смены"><span class="sw hued s'+t+'">'+t+'</span>'+t+':00</button>').join('');
-  h+='<button class="lg" data-h="off" title="Подсветить выходные"><span class="sw off-sw">·</span>Выходной</button>';
+  h+='<button class="lg" data-h="off" title="Выходные по циклу 2/2/3"><span class="sw off-sw">·</span>Выходной</button>';
+  h+='<button class="lg" data-h="offx" title="Разовые дни off: отгулы и переданные смены"><span class="sw offx-sw">off</span>Off</button>';
   h+='<button class="lg" data-h="v" title="Подсветить отпуск"><span class="sw vac-sw">о</span>Отпуск</button>';
+  h+='<button class="lg" data-h="swap" title="Разовые замены: кто-то выходит за коллегу"><span class="sw swap-sw">⇄</span>Замена</button>';
   h+='<span class="lg static"><span class="sw fc-sw">п</span>Прогноз</span>';
   h+='<span class="lg static"><span class="sw ed-sw"></span>Изменено</span>';
-  h+='<span class="lg-hint">Клик по времени — подсветить все такие смены · клик по ячейке — изменить</span>';
+  h+='<span class="lg-hint">Клик по времени — подсветка · клик по ячейке — смена, off, отпуск или замена</span>';
   $('legendRow').innerHTML=h;
 }
 
 function renderFoot(){
   const{cov,list}=lastView;const el=$('footInsight');
-  if(!list.length){el.textContent='';el.className='';return;}
-  const we=cov.filter(c=>wdI(state.y,state.m,c.d)>=5);
-  if(!we.length){el.textContent='В выбранном периоде только будни.';el.className='';return;}
-  const mn=Math.min(...we.map(c=>c.n)),mx=Math.max(...we.map(c=>c.n));
-  const rng=mn===mx?mn+' чел.':mn+'–'+mx+' чел.';
-  const low=mn<prefs.norm;
-  el.innerHTML='Выходные: <b class="'+(low?'insight-bad':'insight-ok')+'">'+rng+'</b> на смене'+(low?' — ниже нормы '+prefs.norm:' — норма выполнена');
-  el.className='';
+  if(!list.length){el.textContent='';return;}
+  const low=cov.filter(c=>c.n<prefs.norm);
+  const mn=Math.min(...cov.map(c=>c.n));
+  if(low.length){
+    el.innerHTML='Ниже нормы '+prefs.norm+': <b class="insight-bad">'+low.length+' дн.</b> · минимум '+mn+' чел. ('+low[0].d+' '+MGEN[state.m]+') — закройте заменами';
+  }else{
+    el.innerHTML='<b class="insight-ok">Все дни не ниже нормы '+prefs.norm+'</b> · минимум '+mn+' чел. на смене';
+  }
 }
 
 /* ================= DRAWER ================= */
@@ -910,7 +989,17 @@ function nextShifts(e){
   for(let k=0;k<45&&r.length<5;k++){
     const dt=new Date(TY,TM,TD+k),y=dt.getFullYear(),m=dt.getMonth(),d=dt.getDate();
     const inf=cellInfo(e,y,m,d);
-    if(typeof inf.v==='number')r.push({dt,v:inf.v,fc:inf.forecast,ed:inf.edited,today:k===0});
+    if(typeof inf.v==='number')r.push({dt,v:inf.v,fc:inf.forecast,sw:inf.swap&&inf.swap.for,today:k===0});
+  }
+  return r;
+}
+function monthEvents(e,y,m){
+  const r=[];
+  for(let d=1;d<=dim(y,m);d++){
+    const inf=cellInfo(e,y,m,d);
+    if(inf.swap&&inf.swap.for)r.push({d,type:'sw',tx:'замена за <b>'+EBI[inf.swap.for].short+'</b> · '+inf.v+':00'});
+    else if(inf.swap&&inf.swap.by)r.push({d,type:'of',tx:'off — смена передана <b>'+EBI[inf.swap.by].short+'</b>'});
+    else if(inf.v==='off')r.push({d,type:'of',tx:'доп. выходной (отгул)'});
   }
   return r;
 }
@@ -919,6 +1008,15 @@ function renderDrawer(){
   const y=state.y,m=state.m,D=dim(y,m);
   const days=[];for(let d=1;d<=D;d++)days.push(d);
   const st=statsFor(e,y,m,days);
+  /* cycle strip */
+  const nowPos=cyclePos(e,TY,TM,TD);
+  let cy='<div class="cycle">';
+  for(let p=0;p<CYCLE_LEN;p++){
+    const w=WORK_POS.has(p);
+    cy+='<span class="cy'+(w?' work hued s'+e.start:'')+(p===nowPos?' now':'')+'" title="День '+(p+1)+' цикла: '+(w?'смена':'выходной')+'"><b>'+(w?'Р':'В')+'</b><small>'+(p+1)+'</small></span>';
+  }
+  cy+='</div><div class="cy-cap">Сегодня — день '+(nowPos+1)+' из 9 ('+(WORK_POS.has(nowPos)?'смена':'выходной')+'). Фаза сотрудника: '+(e.phase+1)+'.</div>';
+  /* mini calendar */
   let cal='<div class="d-cal"><div class="mc-w">'+WD.map(w=>'<span>'+w+'</span>').join('')+'</div><div class="mc-g">';
   for(let i=0;i<wdI(y,m,1);i++)cal+='<span class="mc-d mc-b"></span>';
   for(let d=1;d<=D;d++){
@@ -926,15 +1024,16 @@ function renderDrawer(){
     let cls='mc-d',val='·';
     if(typeof inf.v==='number'){cls+=' hued s'+inf.v;val=inf.v;}
     else if(inf.v==='v'){cls+=' mc-vac';val='о';}
+    else if(inf.v==='off'){cls+=' mc-offx';val='off';}
     else if(inf.v===null){cls+=' mc-off';}
     else{cls+=' mc-nod';val='—';}
     if(inf.forecast)cls+=' mc-fc';
-    if(inf.edited)cls+=' mc-ed';
+    if(inf.swap)cls+=' mc-sw';else if(inf.edited)cls+=' mc-ed';
     if(isToday(y,m,d))cls+=' mc-today';
     cal+='<span class="'+cls+'" title="'+d+' '+MGEN[m]+': '+labelOf(inf.v)+'"><i>'+d+'</i><b>'+val+'</b></span>';
   }
   cal+='</div></div>';
-  const ns=nextShifts(e);
+  const ns=nextShifts(e), ev=monthEvents(e,y,m);
   const vacs=VAC.filter(v=>v.emp===e.id);
   const vacHtml=vacs.length?vacs.map(v=>{
     const[a,b]=[v.from,v.to].map(s=>s.split('-').map(Number));
@@ -945,20 +1044,24 @@ function renderDrawer(){
    '<div class="d-head"><span class="d-ava hued s'+e.start+'">'+initials(e.name)+'</span>'+
    '<div style="min-width:0"><div class="d-name">'+e.name+'</div><div class="d-role">'+e.role+' · клиентский сервис</div></div>'+
    '<button class="btn icon-btn d-close" data-dact="close" aria-label="Закрыть карточку"><span class="ic">'+ic('x')+'</span></button></div>'+
-   '<div class="badges"><span class="badge">График '+e.type+'</span><span class="badge">старт '+e.start+':00</span><span class="badge">смена до '+END_T[e.start]+':00</span></div>'+
-   '<div class="d-pattern">'+(e.type==='2/2'?'Цикл 2/2: две рабочие смены, затем два выходных. Обычное начало — '+e.start+':00.':'Понедельник–пятница — рабочие дни, суббота и воскресенье — выходные. Начало — '+e.start+':00.')+'</div>'+
+   '<div class="badges"><span class="badge">График 2/2/3</span><span class="badge">фаза '+(e.phase+1)+'/9</span><span class="badge">старт '+e.start+':00</span><span class="badge">до '+END_T[e.start]+':00</span></div>'+
+   '<div class="d-pattern">Цикл 9 дней: <b>2 смены → 2 выходных → 3 смены → 2 выходных</b>. Обычное начало — '+e.start+':00. Отпуска, разовые замены и дни off накладываются поверх цикла.</div>'+cy+
    '<div class="d-sec">'+MN[m]+' '+y+'</div>'+cal+
    '<div class="d-sec">Показатели за месяц</div>'+
    '<div class="d-stats">'+
    '<div class="stat"><div class="stat-v" style="color:#38BDF8">'+st.shifts+'</div><div class="stat-l">смен</div></div>'+
    '<div class="stat"><div class="stat-v" style="color:#2DD4BF">'+st.hours+'</div><div class="stat-l">часов</div></div>'+
    '<div class="stat"><div class="stat-v" style="color:#F472B6">'+st.vac+'</div><div class="stat-l">дн. отпуска</div></div>'+
-   '<div class="stat"><div class="stat-v" style="color:#FF7A45">'+st.early+'</div><div class="stat-l">ранних ≤8</div></div>'+
+   '<div class="stat"><div class="stat-v" style="color:#B9C6DC">'+st.off+'</div><div class="stat-l">дн. off</div></div>'+
+   '<div class="stat"><div class="stat-v" style="color:#60A5FA">'+st.swaps+'</div><div class="stat-l">замен</div></div>'+
    '<div class="stat"><div class="stat-v" style="color:#A78BFA">'+st.late+'</div><div class="stat-l">поздних ≥13</div></div>'+
    '</div>'+
+   '<div class="d-sec">Замены и off · '+MN[m].toLowerCase()+'</div><div class="d-list">'+
+   (ev.length?ev.map(x=>'<div class="d-ev"><span class="ev-ico '+(x.type==='sw'?'sw':'of')+'">'+(x.type==='sw'?'⇄':'off')+'</span><span class="ev-tx">'+x.tx+'</span><span class="ev-date">'+x.d+' '+MGEN[m].slice(0,3)+'</span></div>').join('')
+    :'<div class="d-vac none">В этом месяце замен и дней off нет.</div>')+'</div>'+
    '<div class="d-sec">Ближайшие смены</div><div class="d-list">'+
    (ns.length?ns.map(s=>'<div class="shift-row"><span class="sr-date">'+WDF[(s.dt.getDay()+6)%7]+', '+s.dt.getDate()+' '+MGEN[s.dt.getMonth()]+'</span>'+
-     (s.today?'<span class="badge badge-today">сегодня</span>':'')+(s.fc?'<span class="badge badge-fc">прогноз</span>':'')+(s.ed?'<span class="badge badge-ed">правка</span>':'')+
+     (s.today?'<span class="badge badge-today">сегодня</span>':'')+(s.fc?'<span class="badge badge-fc">прогноз</span>':'')+(s.sw?'<span class="badge badge-swap">⇄ замена</span>':'')+
      '<span class="sr-time hued s'+s.v+'">'+s.v+':00–'+END_T[s.v]+':00</span></div>').join('')
     :'<div class="d-vac none">Смен в ближайшие 45 дней нет.</div>')+'</div>'+
    '<div class="d-sec">Отпуск</div><div class="d-vac'+(vacs.length?'':' none')+'">'+vacHtml+'</div>'+
@@ -990,29 +1093,131 @@ function placePop(el,rect){
   if(y<8)y=8;
   el.style.left=x+'px';el.style.top=y+'px';el.style.visibility='';
 }
+function swapCandidates(empId,y,m,d){
+  const cur=overrides[empId+'|'+fiso(y,m,d)];
+  const list=EMPS.filter(o=>o.id!==empId).map(o=>({o,inf:cellInfo(o,y,m,d)}))
+    .filter(x=>typeof x.inf.v==='number'&&!x.inf.swap);
+  if(cur&&cur.swap&&cur.swap.for){
+    const t=EBI[cur.swap.for];
+    if(t&&!list.some(x=>x.o.id===t.id))list.unshift({o:t,inf:{v:cur.v},current:true});
+  }
+  return list;
+}
 function openEditor(empId,d,anchor){
   closeViews();
-  const e=EBI[empId],key=empId+'|'+fiso(state.y,state.m,d);
-  const inf=cellInfo(e,state.y,state.m,d);
-  editorCtx={empId,d,key,prev:(key in overrides)?{...overrides[key]}:undefined};
+  const e=EBI[empId],y=state.y,m=state.m,key=empId+'|'+fiso(y,m,d);
+  const inf=cellInfo(e,y,m,d);
+  const rect=anchor.getBoundingClientRect();
+  editorCtx={empId,d,key,rect};
   const cur=inf.v;
-  let h='<div class="p-head">'+e.short+(inf.forecast?' <span class="badge badge-fc">прогноз</span>':'')+(inf.edited?' <span class="badge badge-ed">правка</span>':'')+'</div>'+
-    '<div class="p-date">'+WDF[wdI(state.y,state.m,d)]+', '+d+' '+MGEN[state.m]+' '+state.y+' · начало смены</div>'+
+  const badges=(inf.forecast?'<span class="badge badge-fc">прогноз</span>':'')+
+    (inf.swap?'<span class="badge badge-swap">⇄ замена</span>':inf.edited?'<span class="badge badge-ed">правка</span>':'')+
+    (cur==='off'?'<span class="badge badge-off">off</span>':'');
+  let info='';
+  if(inf.swap&&inf.swap.for)info='<div class="p-hint" style="margin:0 0 8px;color:var(--info)">Выходит за '+EBI[inf.swap.for].short+' — у неё этот день off.</div>';
+  if(inf.swap&&inf.swap.by)info='<div class="p-hint" style="margin:0 0 8px;color:var(--info)">Смена передана '+EBI[inf.swap.by].short+'.</div>';
+  let h='<div class="p-main"><div class="p-head">'+e.short+' '+badges+'</div>'+
+    '<div class="p-date">'+WDF[wdI(y,m,d)]+', '+d+' '+MGEN[m]+' '+y+' · день '+(cyclePos(e,y,m,d)+1)+'/9 цикла</div>'+info+
     '<div class="p-grid">'+TIMES.map(t=>'<button class="p-tbtn hued s'+t+(cur===t?' cur':'')+'" data-v="'+t+'">'+t+':00</button>').join('')+'</div>'+
-    '<div class="p-row"><button class="p-btn'+(cur===null?' cur':'')+'" data-v="off">Выходной</button>'+
-    '<button class="p-btn vac-btn'+(cur==='v'?' cur':'')+'" data-v="v">Отпуск</button></div>';
-  if(key in overrides)h+='<button class="p-reset" data-v="reset">Вернуть исходное: '+labelOf(baseVal(e,state.y,state.m,d))+'</button>';
-  h+='<div class="p-hint">Правки хранятся локально и подсвечиваются зелёной точкой.</div>';
+    '<div class="p-row"><button class="p-btn off-btn'+(cur==='off'?' cur':'')+'" data-v="off">Off · выходной</button>'+
+    '<button class="p-btn vac-btn'+(cur==='v'?' cur':'')+'" data-v="v">Отпуск</button></div>'+
+    '<button class="p-swapbtn" data-sact="open-swap">⇄ '+(inf.swap&&inf.swap.for?'Изменить замену…':'Разовая замена…')+'</button>';
+  if(key in overrides)h+='<button class="p-reset" data-v="reset">'+(inf.swap?'Убрать замену (обе ячейки)':'Вернуть исходное: '+labelOf(baseVal(e,y,m,d)))+'</button>';
+  h+='<div class="p-hint">Правки хранятся локально: смена — зелёная точка, замена — ⇄, off — стальной чип.</div></div>';
+  /* swap page */
+  const cands=swapCandidates(empId,y,m,d);
+  const defWho=cands.length?cands[0].o.id:'';
+  const defTime=cands.length?(typeof cands[0].inf.v==='number'?cands[0].inf.v:e.start):e.start;
+  h+='<div class="p-swap" hidden><div class="p-head"><span class="ic" style="color:var(--info)">'+ic('swap')+'</span>Разовая замена</div>'+
+    '<div class="p-date">'+e.short+' · '+d+' '+MGEN[m]+' '+y+'</div>';
+  if(cands.length){
+    h+='<label>Кого подменяет</label><select class="p-sel" id="swapWho">'+
+      cands.map(x=>'<option value="'+x.o.id+'"'+(x.o.id===defWho?' selected':'')+'>'+x.o.short+' — смена '+x.inf.v+':00'+(x.current?' (текущая)':'')+'</option>').join('')+'</select>'+
+      '<label>Начало смены</label><select class="p-sel" id="swapTime">'+
+      TIMES.map(t=>'<option value="'+t+'"'+(t===defTime?' selected':'')+'>'+t+':00 – '+END_T[t]+':00</option>').join('')+'</select>'+
+      '<div class="p-hint" id="swapHint"></div>'+
+      '<div class="p-actions"><button class="btn btn-ghost" data-sact="back">Назад</button><button class="btn btn-primary" data-sact="apply-swap">Назначить</button></div>';
+  }else{
+    h+='<div class="p-hint">В этот день некого подменять: коллеги отдыхают по циклу, в отпуске или уже участвуют в заменах.</div>'+
+      '<div class="p-actions"><button class="btn btn-ghost" data-sact="back">Назад</button><button class="btn" disabled>Назначить</button></div>';
+  }
+  h+='</div>';
   const el=$('editor');el.innerHTML=h;
-  placePop(el,anchor.getBoundingClientRect());
+  updateSwapHint();
+  placePop(el,rect);
   editorOpen=true;
   const f=el.querySelector('.p-tbtn.cur')||el.querySelector('.p-tbtn');if(f)f.focus();
 }
+function updateSwapHint(){
+  const who=$('swapWho'),hint=$('swapHint');
+  if(!who||!hint||!editorCtx)return;
+  const t=EBI[who.value],me=EBI[editorCtx.empId];
+  hint.innerHTML=t?('<b style="color:var(--ink2)">'+t.short+'</b> получит off, смена перейдёт к <b style="color:var(--ink2)">'+me.short+'</b>. Обе ячейки можно вернуть одним действием.'):'';
+}
 function closeEditor(){if(!editorOpen)return;editorOpen=false;editorCtx=null;$('editor').classList.remove('open');}
 
-function applyOverride(key,entry){
-  if(entry===undefined)delete overrides[key];else overrides[key]=entry;
+function restoreSnap(snap){
+  Object.keys(snap).forEach(k=>{if(snap[k]===undefined)delete overrides[k];else overrides[k]=snap[k];});
   persist();renderAll();
+}
+function breakPair(key,empId,d,snap){
+  const cur=overrides[key];
+  if(!(cur&&cur.swap))return false;
+  const other=cur.swap.for||cur.swap.by;
+  const ok=other+'|'+fiso(state.y,state.m,d);
+  const oe=overrides[ok];
+  if(oe&&oe.swap&&(oe.swap.for===empId||oe.swap.by===empId)){
+    if(!(ok in snap))snap[ok]={...oe};
+    delete overrides[ok];
+    return true;
+  }
+  return false;
+}
+function editorApply(val){
+  if(!editorCtx)return;
+  const{empId,d,key}=editorCtx;
+  const e=EBI[empId],cur=overrides[key];
+  const snap={[key]:cur?{...cur}:undefined};
+  let broke=false,msg='';
+  if(val==='reset'){
+    broke=breakPair(key,empId,d,snap);
+    delete overrides[key];
+    msg=e.short+' · '+d+' '+MGEN[state.m]+': '+(broke?'замена убрана':'правка сброшена');
+  }else if(val==='off'||val==='v'){
+    broke=breakPair(key,empId,d,snap);
+    overrides[key]={v:val==='off'?'off':'v'};
+    msg=(broke?'Замена отменена · ':'')+e.short+' · '+d+' '+MGEN[state.m]+' → '+(val==='off'?'off':'отпуск');
+  }else{
+    const n=+val;
+    if(cur&&cur.swap&&cur.swap.by){
+      broke=breakPair(key,empId,d,snap);
+      overrides[key]={v:n};
+    }else{
+      const en={v:n};
+      if(cur&&cur.swap&&cur.swap.for)en.swap={for:cur.swap.for};
+      overrides[key]=en;
+    }
+    msg=(broke?'Замена отменена · ':'')+e.short+' · '+d+' '+MGEN[state.m]+' → '+n+':00';
+  }
+  persist();renderAll();closeEditor();
+  toast('ok',msg,()=>restoreSnap(snap));
+}
+function applySwap(){
+  if(!editorCtx)return;
+  const whoSel=$('swapWho'),timeSel=$('swapTime');
+  if(!whoSel||!timeSel)return;
+  const{empId,d,key}=editorCtx;
+  const who=whoSel.value,t=+timeSel.value;
+  if(!who||who===empId)return;
+  const thatKey=who+'|'+fiso(state.y,state.m,d);
+  const cur=overrides[key];
+  const snap={[key]:cur?{...cur}:undefined};
+  snap[thatKey]=overrides[thatKey]?{...overrides[thatKey]}:undefined;
+  breakPair(key,empId,d,snap);
+  overrides[key]={v:t,swap:{for:who}};
+  overrides[thatKey]={v:'off',swap:{by:empId}};
+  persist();renderAll();closeEditor();
+  toast('ok','Замена: '+EBI[empId].short+' за '+EBI[who].short+' · '+d+' '+MGEN[state.m]+' · '+t+':00',()=>restoreSnap(snap));
 }
 
 function renderViewsList(){
@@ -1063,16 +1268,19 @@ function cellTip(btn){
   const e=EBI[btn.dataset.emp],d=+btn.dataset.d;
   const inf=cellInfo(e,state.y,state.m,d);
   let line=typeof inf.v==='number'?'Смена '+inf.v+':00 – '+END_T[inf.v]+':00':labelOf(inf.v);
+  if(inf.swap&&inf.swap.for)line+=' · замена за '+EBI[inf.swap.for].short;
+  if(inf.swap&&inf.swap.by)line+=' · смена передана '+EBI[inf.swap.by].short;
   let badges='';
-  if(inf.forecast)badges+='<span class="badge badge-fc">прогноз '+e.type+'</span>';
+  if(inf.swap)badges+='<span class="badge badge-swap">⇄ разовая замена</span>';
+  if(inf.forecast)badges+='<span class="badge badge-fc">прогноз 2/2/3</span>';
   if(inf.edited)badges+='<span class="badge badge-ed">изменено · было '+labelOf(baseVal(e,state.y,state.m,d))+'</span>';
   if(isToday(state.y,state.m,d))badges+='<span class="badge badge-today">сегодня</span>';
-  return '<div class="tt-title">'+e.name+'</div><div>'+WDF[wdI(state.y,state.m,d)]+', '+d+' '+MGEN[state.m]+' '+state.y+'</div><div>'+line+'</div>'+(badges?'<div class="tt-badges">'+badges+'</div>':'');
+  return '<div class="tt-title">'+e.name+'</div><div>'+WDF[wdI(state.y,state.m,d)]+', '+d+' '+MGEN[state.m]+' '+state.y+' · день '+(cyclePos(e,state.y,state.m,d)+1)+'/9</div><div>'+line+'</div>'+(badges?'<div class="tt-badges">'+badges+'</div>':'');
 }
 function covTip(el){
   const d=+el.dataset.d,c=lastView.cov.find(x=>x.d===d);if(!c)return'';
   const lvl=c.n>=prefs.norm?'норма выполнена':c.n>=Math.max(1,prefs.norm-2)?'чуть ниже нормы':'ниже нормы '+prefs.norm;
-  return '<div class="tt-title">'+d+' '+MGEN[state.m]+' · '+c.n+' на смене</div><div>'+lvl+'</div><div>ранние (≤8): '+c.early+' · поздние (≥13): '+c.late+'</div>';
+  return '<div class="tt-title">'+d+' '+MGEN[state.m]+' · '+c.n+' на смене</div><div>'+lvl+'</div><div>ранние (≤8): '+c.early+' · поздние (≥13): '+c.late+(c.swaps?' · замен: '+c.swaps:'')+'</div>';
 }
 
 /* ================= ACTIONS ================= */
@@ -1121,19 +1329,22 @@ function resetEdits(){
   const snap={...overrides};
   if(!Object.keys(snap).length)return;
   overrides={};persist();renderAll();
-  toast('warn','Все правки сброшены ('+Object.keys(snap).length+')',()=>{Object.assign(overrides,snap);persist();renderAll();});
+  toast('warn','Все правки, замены и off сброшены ('+Object.keys(snap).length+' ячеек)',()=>{Object.assign(overrides,snap);persist();renderAll();});
 }
 function exportCSV(){
   const{days,list,stats}=lastView;
   const q=s=>{s=String(s);return/[;"\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s;};
-  const rows=[['Сотрудник','График',...days.map(d=>d+' '+MGEN[state.m]+' ('+WD[wdI(state.y,state.m,d)]+')'),'Смен','Часы'].map(q).join(';')];
+  const rows=[['Сотрудник','График','Фаза',...days.map(d=>d+' '+MGEN[state.m]+' ('+WD[wdI(state.y,state.m,d)]+')'),'Смен','Часы','Замен','Off'].map(q).join(';')];
   list.forEach(e=>{
-    const cells=days.map(d=>{const v=cellInfo(e,state.y,state.m,d).v;
-      return typeof v==='number'?v+':00':v==='v'?'отпуск':'';});
-    rows.push([e.name,e.type,...cells,stats[e.id].shifts,stats[e.id].hours].map(q).join(';'));
+    const cells=days.map(d=>{const inf=cellInfo(e,state.y,state.m,d),v=inf.v;
+      if(typeof v==='number')return v+':00'+(inf.swap&&inf.swap.for?' (замена за '+EBI[inf.swap.for].short+')':'');
+      if(v==='v')return'отпуск';
+      if(v==='off')return'off'+(inf.swap&&inf.swap.by?' (смена у '+EBI[inf.swap.by].short+')':'');
+      return'';});
+    rows.push([e.name,'2/2/3',e.phase+1,...cells,stats[e.id].shifts,stats[e.id].hours,stats[e.id].swaps,stats[e.id].off].map(q).join(';'));
   });
   const filled=FILLED.has(mkey(state.y,state.m));
-  const fname='grafik-'+state.y+'-'+pad(state.m+1)+(filled?'':'-prognoz')+'.csv';
+  const fname='grafik-2-2-3-'+state.y+'-'+pad(state.m+1)+(filled?'':'-prognoz')+'.csv';
   const blob=new Blob(['\uFEFF'+rows.join('\r\n')],{type:'text/csv;charset=utf-8'});
   const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=fname;
   document.body.appendChild(a);a.click();a.remove();
@@ -1180,7 +1391,8 @@ function bind(){
 
   $('legendRow').addEventListener('click',e=>{
     const b=e.target.closest('[data-h]');if(!b)return;
-    const v=b.dataset.h==='off'?'off':b.dataset.h==='v'?'v':+b.dataset.h;
+    const raw=b.dataset.h;
+    const v=(raw==='off'||raw==='offx'||raw==='v'||raw==='swap')?raw:+raw;
     state.highlight=state.highlight===v?null:v;
     renderAll();
   });
@@ -1239,21 +1451,30 @@ function bind(){
 
   /* editor */
   $('editor').addEventListener('click',e=>{
-    const b=e.target.closest('[data-v]');if(!b||!editorCtx)return;
-    const{empId,d,key,prev}=editorCtx;
-    const emp=EBI[empId],val=b.dataset.v;
-    let entry;
-    if(val==='reset')entry=undefined;
-    else if(val==='off')entry={v:null};
-    else if(val==='v')entry={v:'v'};
-    else entry={v:+val};
-    const wasForecast=!FILLED.has(mkey(state.y,state.m))&&!(key in overrides);
-    applyOverride(key,entry);
-    closeEditor();
-    const msg=entry===undefined
-      ?emp.short+' · '+d+' '+MGEN[state.m]+': правка сброшена'
-      :emp.short+' · '+d+' '+MGEN[state.m]+' → '+labelOf(entry.v)+(wasForecast?' (подтверждено)':'');
-    toast('ok',msg,()=>applyOverride(key,prev));
+    const vb=e.target.closest('[data-v]');
+    if(vb){editorApply(vb.dataset.v);return;}
+    const sa=e.target.closest('[data-sact]');
+    if(!sa||!editorCtx)return;
+    const act=sa.dataset.sact,el=$('editor');
+    if(act==='open-swap'){
+      el.querySelector('.p-main').hidden=true;
+      el.querySelector('.p-swap').hidden=false;
+      updateSwapHint();placePop(el,editorCtx.rect);
+      const s=$('swapWho');if(s)s.focus();
+    }else if(act==='back'){
+      el.querySelector('.p-swap').hidden=true;
+      el.querySelector('.p-main').hidden=false;
+      placePop(el,editorCtx.rect);
+    }else if(act==='apply-swap'){applySwap();}
+  });
+  $('editor').addEventListener('change',e=>{
+    if(e.target.id==='swapWho'&&editorCtx){
+      const t=EBI[e.target.value];
+      const inf=t?cellInfo(t,state.y,state.m,editorCtx.d):null;
+      const ts=$('swapTime');
+      if(ts&&inf&&typeof inf.v==='number')ts.value=inf.v;
+      updateSwapHint();
+    }
   });
 
   /* views popover */
