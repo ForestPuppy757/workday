@@ -60,6 +60,7 @@ body.lock{overflow:hidden}
 .tdot{width:10px;height:10px;border-radius:50%;flex:none}
 .lg-badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
 .lg-badge{font:700 11px var(--fb);padding:6px 12px;border-radius:999px;border:1px solid var(--line2);background:var(--surf2);color:var(--ink2)}
+.lg-badge.live{border-color:#34D39966;color:var(--ok);background:#34D39912}
 .lg-times{display:flex;gap:5px;flex-wrap:wrap;margin-top:12px}
 .lg-time{width:38px;height:26px;border-radius:7px;display:grid;place-items:center;font:700 10.5px var(--fm)}
 .lg-roles{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
@@ -68,6 +69,7 @@ body.lock{overflow:hidden}
 .lg-card{padding:26px;border-radius:20px;border:1px solid var(--line2);background:rgba(15,25,50,.92);backdrop-filter:blur(18px);box-shadow:0 30px 80px rgba(0,0,0,.55);animation:rise .5s both}
 .lg-card h2{font:700 18px var(--fd)}
 .lg-card .sub{font:500 12px var(--fb);color:var(--ink3);margin:6px 0 16px}
+.lg-now{display:flex;align-items:center;gap:9px;margin:0 0 14px;padding:9px 12px;border-radius:12px;border:1px solid #34D39940;background:#34D3990d;font:600 12px var(--fb);color:var(--ok)}
 .f-lbl{display:block;font:700 10.5px var(--fb);letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);margin:12px 0 5px}
 .f-inp{width:100%;padding:11px 13px;border-radius:11px;border:1px solid var(--line2);background:#0A1226;color:var(--ink);font:600 13px var(--fb)}
 .f-inp:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px #5B7CFF22}
@@ -91,8 +93,8 @@ body.lock{overflow:hidden}
 .pill{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border-radius:999px;border:1px solid var(--line2);background:var(--surf2);color:var(--ink2);font:600 12px var(--fb);white-space:nowrap}
 button.pill{cursor:pointer;transition:.18s}
 button.pill:hover{border-color:var(--brand);color:var(--ink)}
-.pulse{width:7px;height:7px;border-radius:50%;background:var(--brand);animation:pu 2.2s infinite}
-@keyframes pu{0%{box-shadow:0 0 0 0 #5B7CFF88}70%{box-shadow:0 0 0 8px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.pulse{width:7px;height:7px;border-radius:50%;background:var(--ok);animation:pu 2.2s infinite}
+@keyframes pu{0%{box-shadow:0 0 0 0 #34D39988}70%{box-shadow:0 0 0 8px transparent}100%{box-shadow:0 0 0 0 transparent}}
 .uchip{display:flex;align-items:center;gap:8px;padding:5px 11px 5px 5px;border-radius:999px;border:1px solid var(--line2);background:var(--surf2)}
 .uava{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font:700 10px var(--fb);background:linear-gradient(135deg,#5B7CFF,#8B5CF6);color:#fff}
 .uname{font:700 12px var(--fb);max-width:130px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -205,15 +207,15 @@ table.mx{border-collapse:separate;border-spacing:0;table-layout:fixed;width:max-
 .dwd{display:block;font:700 9px var(--fb);letter-spacing:.1em;text-transform:uppercase;color:var(--ink3);margin-top:1px}
 .dhead.we .dnum{color:var(--bad)}
 .dhead.we .dwd{color:#FB718599}
-.dhead.today .dnum{display:inline-block;background:linear-gradient(135deg,#5B7CFF,#8B5CF6);color:#fff;border-radius:8px;padding:1px 8px;box-shadow:0 3px 10px #5B7CFF55}
-.dhead.today .dwd{color:var(--brand)}
+.dhead.today .dnum{display:inline-block;background:linear-gradient(135deg,#34D399,#2DD4BF);color:#04121A;border-radius:8px;padding:1px 8px;box-shadow:0 3px 10px #34D39955}
+.dhead.today .dwd{color:var(--ok)}
 .mx tbody th.rowname{position:sticky;left:0;z-index:5;background:var(--surf);text-align:left;border-bottom:1px solid #182647;box-shadow:1px 0 0 var(--line)}
 .mx tbody th.rowname.psy{border-left:3px solid #A78BFA}
 .mx tbody th.rowname.ang{border-left:3px solid #38BDF8}
 .mx tbody td{border-bottom:1px solid #182647;padding:3px;width:var(--dw)}
 .mx tbody tr:hover th.rowname{background:#152142}
 .mx td.wecol{background:rgba(251,113,133,.05)}
-.mx td.todaycol,.mx th.todaycol{background:rgba(91,124,255,.09)}
+.mx td.todaycol,.mx th.todaycol{background:rgba(52,211,153,.08)}
 .grid-scroll.sx .rowname,.grid-scroll.sx thead th.corner,.grid-scroll.sx td.covlabel{box-shadow:8px 0 16px -8px rgba(0,0,0,.7),1px 0 0 var(--line)}
 .grid-scroll.sx thead th.corner{box-shadow:8px 0 16px -8px rgba(0,0,0,.7),1px 0 0 var(--line),0 1px 0 var(--line)}
 tr.teamrow td{background:#0E1830;border-bottom:1px solid var(--line);border-top:1px solid var(--line);padding:7px 14px}
@@ -310,13 +312,13 @@ tr.anim{animation:rowin .45s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(
 .yc b{font:700 13px var(--fm);line-height:1.1}
 .yc small{font:600 8.5px var(--fb);color:var(--ink3);line-height:1.2}
 .yc:hover{transform:translateY(-1px);border-color:var(--brand)}
-.yc.now{outline:2px solid var(--brand);outline-offset:1px}
+.yc.now{outline:2px solid var(--ok);outline-offset:1px}
 .yc.fc{border-style:dashed}
 .yr-cov{display:flex;align-items:flex-end;gap:1px;height:80px;padding:8px 2px 0;overflow-x:auto}
 .yb{flex:1;min-width:2px;border-radius:2px 2px 0 0;background:linear-gradient(180deg,#34D399,#2DD4BF);height:calc(4px + var(--p)*56px)}
 .yb.warn{background:linear-gradient(180deg,#FBBF24,#FF7A45)}
 .yb.bad{background:linear-gradient(180deg,#FB7185,#F472B6)}
-.yb.today{outline:1px solid var(--brand);outline-offset:1px}
+.yb.today{outline:1px solid var(--ok);outline-offset:1px}
 .yr-months{display:flex;gap:1px;padding:4px 2px 0}
 .yr-months span{flex:1;text-align:center;font:700 9px var(--fb);letter-spacing:.05em;text-transform:uppercase;color:var(--ink3);min-width:20px}
 /* tables */
@@ -358,14 +360,14 @@ tr.anim{animation:rowin .45s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(
 .badge-swap{color:var(--info);border-color:#60A5FA50;background:#60A5FA12}
 .badge-off{color:#B9C6DC;border-color:#94A3B850;background:#94A3B812}
 .badge-ok{color:var(--ok);border-color:#34D39950;background:#34D39912}
-.badge-today{color:#fff;border-color:transparent;background:linear-gradient(135deg,#5B7CFF,#8B5CF6)}
+.badge-today{color:#04121A;border-color:transparent;background:linear-gradient(135deg,#34D399,#2DD4BF)}
 .d-pattern{font:500 12px/1.55 var(--fb);color:var(--ink2);margin-top:10px;padding:10px 12px;border-radius:12px;background:var(--surf2);border:1px solid var(--line)}
 .cycle{display:flex;gap:3px;margin-top:10px}
 .cy{flex:1;height:36px;border-radius:7px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;border:1px solid var(--line);background:#FFFFFF06;color:var(--ink3)}
 .cy b{font:700 9.5px var(--fm);line-height:1}
 .cy small{font:600 7px var(--fb);line-height:1;opacity:.8}
 .cy.work{background:var(--hb);border-color:var(--hd);color:var(--h)}
-.cy.now{outline:2px solid var(--brand);outline-offset:1px}
+.cy.now{outline:2px solid var(--ok);outline-offset:1px}
 .cy-cap{font:500 10.5px var(--fb);color:var(--ink3);margin-top:6px}
 .d-sec{font:700 11px var(--fb);letter-spacing:.1em;text-transform:uppercase;color:var(--ink3);margin:18px 0 8px}
 .d-cal{border:1px solid var(--line);border-radius:14px;padding:10px;background:var(--surf)}
@@ -383,7 +385,7 @@ tr.anim{animation:rowin .45s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(
 .mc-d.vac{background:repeating-linear-gradient(135deg,#F472B630 0 4px,#F472B614 4px 8px);border-color:#F472B655;color:#F9A8D4}
 .mc-d.nod{border:1px dashed #FFFFFF18;color:var(--ink3)}
 .mc-d.fc{border-style:dashed}
-.mc-d.today{outline:2px solid var(--brand);outline-offset:1px}
+.mc-d.today{outline:2px solid var(--ok);outline-offset:1px}
 .mc-d.ed::after{content:"";position:absolute;top:3px;right:3px;width:4px;height:4px;border-radius:50%;background:var(--edit)}
 .mc-d.sw::after{content:"⇄";position:absolute;top:1px;right:3px;font:700 8px var(--fb);color:var(--info)}
 .mc-b{visibility:hidden}
@@ -499,12 +501,12 @@ noscript{display:block;padding:100px 20px;text-align:center;color:var(--ink2);fo
 <div id="loginView" class="hidden">
   <div class="lg-hero">
     <h1>График смен <em>2/2/3</em><br>Псайдаки · Ангелы Чарли</h1>
-    <p>Факт за 2023–2026 — четыре года, 1461 день, включая високосный 2024-й. У каждого сотрудника своё время начала смены; правка времени применяется только к дню или ко всем будущим сменам этого человека. Команда, работающая сегодня, всегда отображается первой. Отпуска, разовые замены и дни off, должности и роли, сохранённые виды, экспорт и журнал действий.</p>
+    <p>Факт за 2023–2026 — четыре года, включая високосный 2024-й. Дата в дашборде живая: берётся из системы и обновляется сама каждый день, поэтому «сегодня», порядок команд и прогноз всегда соответствуют реальному дню. У каждого сотрудника своё время начала; правка времени применяется только к дню или ко всем будущим сменам этого человека.</p>
     <div class="lg-teams">
       <div class="lg-team"><b><span class="tdot" style="background:#A78BFA"></span>Псайдаки · 6</b><span>Захарова 8:00 · Емелина 9:00 · Виноградов 10:00 · Савельев 13:00 · Барышникова 13:00 · Старикова 10:00</span></div>
       <div class="lg-team"><b><span class="tdot" style="background:#38BDF8"></span>Ангелы Чарли · 6</b><span>Краснова 7:00 · Баклушина 13:00 · Архипова 9:00 · Андронова 13:00 · Гришина 11:00 · Морозова 10:00</span></div>
     </div>
-    <div class="lg-badges"><span class="lg-badge">Смена 12 часов</span><span class="lg-badge">Цикл 14 дней: 3·2·2·3·2·2</span><span class="lg-badge">По 6 человек в смене</span><span class="lg-badge">Смена сегодня — первой</span><span class="lg-badge">Ретроспектива 2023–2026</span></div>
+    <div class="lg-badges"><span class="lg-badge live">Живая дата · обновляется сама</span><span class="lg-badge">Смена 12 часов</span><span class="lg-badge">Цикл 14 дней: 3·2·2·3·2·2</span><span class="lg-badge">По 6 человек в смене</span><span class="lg-badge">Смена сегодня — первой</span></div>
     <div class="lg-times" id="lgTimes"></div>
     <div class="lg-roles">
       <div class="lg-role"><b>Администратор</b>график и время, должности, утверждение прогноза, пользователи</div>
@@ -515,6 +517,7 @@ noscript{display:block;padding:100px 20px;text-align:center;color:var(--ink2);fo
   <form class="lg-card" id="loginForm" novalidate>
     <h2>Вход в систему</h2>
     <div class="sub">Учётные записи выдаёт администратор. Роль определяет права.</div>
+    <div class="lg-now"><span class="pulse"></span><span id="lgNow">сегодня</span></div>
     <label class="f-lbl">Логин</label><input class="f-inp" id="lgLogin" autocomplete="username" placeholder="admin">
     <label class="f-lbl">Пароль</label><input class="f-inp" id="lgPass" type="password" autocomplete="current-password" placeholder="••••••••">
     <div class="f-err" id="lgErr"></div>
@@ -600,8 +603,8 @@ noscript{display:block;padding:100px 20px;text-align:center;color:var(--ink2);fo
           <span id="footInsight"></span>
         </div>
         <div class="foot-right">
-          <span>Факт: 2023–2026 · прогноз: январь–апрель 2027</span>
-          <span>Обновлено 09.12.2026, 08:40 · данные в браузере</span>
+          <span id="rangeLine">Факт и прогноз</span>
+          <span id="stampLine">Обновлено</span>
         </div>
       </div>
     </section>
@@ -681,18 +684,18 @@ noscript{display:block;padding:100px 20px;text-align:center;color:var(--ink2);fo
 <div class="pop views-pop" id="viewsPop" role="dialog" aria-label="Сохранённые виды"></div>
 <div class="tooltip" id="tooltip" aria-hidden="true"></div>
 <div class="toasts" id="toasts" aria-live="polite"></div>
-<noscript>Для работы дашборда включите JavaScript.</noscript>
+<noscript>Для работы дашборга включите JavaScript.</noscript>
 
 <script>
 (function(){'use strict';
-/* ================= CONSTANTS ================= */
+/* ================= LIVE DATE ================= */
+let NOW=new Date();
+let TY=NOW.getFullYear(),TM=NOW.getMonth(),TD=NOW.getDate();
+let dayKey=TY+'-'+TM+'-'+TD;
 const MN=['Январь','Февраль','Март','Апрель','Май','Июнь','Июль','Август','Сентябрь','Октябрь','Ноябрь','Декабрь'];
 const MGEN=['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];
 const WD=['пн','вт','ср','чт','пт','сб','вс'];
 const WDF=['понедельник','вторник','среда','четверг','пятница','суббота','воскресенье'];
-const YEARS=[2023,2024,2025,2026,2027];
-const MONTHS=[];for(let y=2023;y<=2026;y++)for(let m=0;m<12;m++)MONTHS.push([y,m]);for(let m=0;m<4;m++)MONTHS.push([2027,m]);
-const TODAY=new Date(2026,11,9),TY=2026,TM=11,TD=9;
 const SHIFT_HOURS=12;
 const TIMES=[7,8,9,10,11,12,13,14,15];
 const TEAMS={psy:{name:'Псайдаки',cls:'tp',dot:'#A78BFA'},ang:{name:'Ангелы Чарли',cls:'ta',dot:'#38BDF8'}};
@@ -747,6 +750,19 @@ const HISTORY={
  '2026-11':{psy:[1,4,5,6,9,10,14,15,18,19,20,23,24,28,29],ang:[2,3,7,8,11,12,13,16,17,21,22,25,26,27,30,31]}
 };
 const ANCHOR=Date.UTC(2026,11,4,12);
+const HIST_KEYS=Object.keys(HISTORY);
+const HIST_YEARS=[...new Set(HIST_KEYS.map(k=>+k.split('-')[0]))].sort();
+const HIST_DAYS=HIST_KEYS.reduce((a,k)=>{const p=k.split('-');return a+new Date(+p[0],+p[1]+1,0).getDate();},0);
+let MONTHS=[],YEARS=[];
+function buildMonths(){
+ MONTHS=[];
+ const endIdx=(TY*12+TM)+4;
+ const histEnd=Math.max(...HIST_KEYS.map(k=>{const p=k.split('-');return (+p[0])*12+(+p[1]);}));
+ const last=Math.max(endIdx,histEnd);
+ for(let i=2023*12;i<=last;i++)MONTHS.push([Math.floor(i/12),i%12]);
+ YEARS=[];for(let y=2023;y<=Math.max(TY+1,2027);y++)YEARS.push(y);
+}
+buildMonths();
 const POS_LEAD='Ведущий специалист клиентского сервиса по работе с социальными сетями';
 const POS_SPEC='Специалист клиентского сервиса по работе с социальными сетями в Ярославле';
 const EMP_SEED=[
@@ -801,6 +817,8 @@ function parseT(s){
 }
 function timeClass(t){const n=Math.min(15,Math.max(7,Math.round(t)));return 't'+n;}
 const isPreset=t=>TIMES.some(x=>Math.abs(x-t)<1e-9);
+function todayLabel(){return 'сегодня · '+WD[wdI(TY,TM,TD)]+', '+TD+' '+MGEN[TM].slice(0,3)+' '+TY;}
+function stampText(){const n=new Date();return pad(n.getDate())+'.'+pad(n.getMonth()+1)+'.'+n.getFullYear()+', '+pad(n.getHours())+':'+pad(n.getMinutes());}
 const IC={chevL:'<path d="m15 18-6-6 6-6"/>',chevR:'<path d="m9 18 6-6-6-6"/>',x:'<path d="M18 6 6 18M6 6l12 12"/>',
  users:'<path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
  cal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
@@ -826,7 +844,7 @@ const ic=n=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-w
 /* ================= DB ================= */
 let DB,session=null;
 function defaultDB(){
- const ms={};Object.keys(HISTORY).forEach(k=>ms[k]={status:'actual'});
+ const ms={};HIST_KEYS.forEach(k=>ms[k]={status:'actual'});
  return{
  users:[{id:'u1',login:'admin',name:'Владелец графика',pass:hash('admin2026'),role:'admin'},
         {id:'u2',login:'moder',name:'Модератор ролей',pass:hash('moder2026'),role:'mod'},
@@ -871,14 +889,13 @@ function cellInfo(e,y,m,d){
 }
 function baseVal(e,y,m,d){return vacOn(e.id,y,m,d)?'v':(teamWorks(e.team,y,m,d)?'w':null);}
 function labelOf(v,t){if(v==='w')return'смена '+rangeT(t==null?9:t);if(v==='v')return'отпуск';if(v==='o')return'off (отгул)';if(v==='r')return'выходной';if(v===null)return'выходной по циклу';return'нет данных';}
-/* фокусный день периода: сегодня, если он виден, иначе первый день периода */
 function anchorDay(days){return (year===TY&&month===TM&&days.includes(TD))?TD:days[0];}
 function teamOrderFor(days){const a=anchorDay(days);return teamWorks('psy',year,month,a)?['psy','ang']:['ang','psy'];}
 
 /* ================= VIEW STATE ================= */
 let tab='schedule',year=TY,month=TM,mode='month',wi=0,teamFilter='all',search='',sort='name';
 let timeFilter=new Set(),statusFilter=null;
-let yearTab=2026,yearMode='team';
+let yearTab=TY,yearMode='team';
 let lastView=null,firstPaint=true,jumpFlag=true,dragId=null;
 let drawerEmp=null,lastFocus=null,editorCtx=null,roleCtx=null,pwdCtx=null,timeCtx=null,filterCtx=null,viewsOpen=false;
 const anims=new Map();
@@ -929,15 +946,43 @@ function countUp(el,val){const from=+el.dataset.v||0;el.dataset.v=val;if(reduced
  const step=t=>{const p=Math.min(1,(t-t0)/420),e=1-Math.pow(1-p,3);el.textContent=Math.round(from+(val-from)*e);if(p<1)anims.set(el,requestAnimationFrame(step));};
  anims.set(el,requestAnimationFrame(step));}
 
+/* ================= LIVE DATE TICK ================= */
+function updateDateUI(){
+ const lbl=todayLabel();
+ const a=$('topTodayLabel');if(a)a.textContent=lbl;
+ const b=$('lgNow');if(b)b.textContent=lbl+' · '+WDF[wdI(TY,TM,TD)];
+ const c=$('stampLine');if(c)c.textContent='Обновлено '+stampText()+' · данные в браузере';
+ const r=$('rangeLine');
+ if(r){
+  const fc=MONTHS.filter(([y,m])=>!HISTORY[mkey(y,m)]);
+  const f0=fc[0],f1=fc[fc.length-1];
+  r.textContent='Факт: '+HIST_YEARS[0]+'–'+HIST_YEARS[HIST_YEARS.length-1]+' ('+HIST_DAYS+' дн) · прогноз: '+(f0?MN[f0[1]].toLowerCase()+' '+f0[0]:'—')+' – '+(f1?MN[f1[1]].toLowerCase()+' '+f1[0]:'—');
+ }
+}
+function tickDate(){
+ const n=new Date(),k=n.getFullYear()+'-'+n.getMonth()+'-'+n.getDate();
+ if(k!==dayKey){
+  dayKey=k;NOW=n;TY=n.getFullYear();TM=n.getMonth();TD=n.getDate();
+  buildMonths();
+  if(!MONTHS.some(([y,m])=>y===year&&m===month)){year=TY;month=TM;wi=0;}
+  if(!YEARS.includes(yearTab))yearTab=TY;
+  updateDateUI();
+  if(session){renderAll();if(tab==='year')renderYear();}
+  toast('info','Новый день: '+WD[wdI(TY,TM,TD)]+', '+TD+' '+MGEN[TM]+' '+TY+'. График и порядок команд обновлены.');
+ }else{
+  NOW=n;updateDateUI();
+ }
+}
+
 /* ================= SHELL ================= */
-function showLogin(){$('loginView').classList.remove('hidden');$('appView').classList.add('hidden');}
+function showLogin(){$('loginView').classList.remove('hidden');$('appView').classList.add('hidden');updateDateUI();}
 function enterApp(){
  $('loginView').classList.add('hidden');$('appView').classList.remove('hidden');
  $('uAva').textContent=initials(session.name);$('uName').textContent=session.name;
  const r=$('uRole');r.textContent=ROLE_RU[session.role];r.className='urole '+session.role;
  if(tab==='users'&&!can('manageUsers'))tab='schedule';
  if(tab==='journal'&&!can('viewLog'))tab='schedule';
- buildTabs();switchTab(tab);
+ buildTabs();switchTab(tab);updateDateUI();
 }
 function buildTabs(){
  const items=[['schedule','График','cal'],['year','Ретроспектива','grid'],['team','Команда','users']];
@@ -958,13 +1003,13 @@ function switchTab(id){
 }
 
 /* ================= RENDER: SCHEDULE ================= */
-function renderAll(){hideTip();lastView=computeView();renderControls();renderKPIs();renderBanner();renderGrid();renderLegend();renderFoot();if(drawerEmp)renderDrawer();if(tab==='year')renderYear();if(tab==='team')renderTeam();}
+function renderAll(){hideTip();lastView=computeView();renderControls();renderKPIs();renderBanner();renderGrid();renderLegend();renderFoot();if(drawerEmp)renderDrawer();if(tab==='year')renderYear();if(tab==='team')renderTeam();updateDateUI();}
 function statusLabel(st){return st==='actual'?'факт':st==='approved'?'утверждён':'прогноз';}
 function renderControls(){
  const sel=$('monthSel');
- sel.innerHTML=MONTHS.map(([y,m],i)=>'<option value="'+i+'">'+MN[m]+' '+y+' · '+statusLabel(monthStatus(mkey(y,m)))+'</option>').join('');
+ sel.innerHTML=MONTHS.map(([y,m],i)=>'<option value="'+i+'">'+MN[m]+' '+y+' · '+statusLabel(monthStatus(mkey(y,m)))+(isToday(y,m,1)?' · текущий':'')+'</option>').join('');
  const mi=MONTHS.findIndex(([y,m])=>y===year&&m===month);
- sel.value=mi;
+ sel.value=mi<0?0:mi;
  const list=winsFor(mode,year,month);
  $('prevBtn').disabled=mode==='month'?mi<=0:(mi<=0&&wi<=0);
  $('nextBtn').disabled=mode==='month'?mi>=MONTHS.length-1:(mi>=MONTHS.length-1&&wi>=list.length-1);
@@ -1010,11 +1055,11 @@ function renderBanner(){
  const nOvr=Object.keys(DB.overrides).filter(x=>x.split('|')[1].startsWith(pref)).length;
  b.className='banner'+(approved?' approved':'');
  b.innerHTML='<div class="b-ico"><span class="ic" style="width:18px;height:18px">'+ic(approved?'check':'sparkles')+'</span></div>'+
-  '<div class="b-tx"><div class="b-title">'+(approved?'Прогноз утверждён · '+MN[month]+' '+year:'Прогноз · '+MN[month]+' '+year+' — продолжение декабрьского цикла')+
+  '<div class="b-tx"><div class="b-title">'+(approved?'Прогноз утверждён · '+MN[month]+' '+year:'Прогноз · '+MN[month]+' '+year+' — продолжение цикла от декабря 2026')+
   (nOvr?'<span class="confirmed">Правок: '+nOvr+'</span>':'')+'</div>'+
   '<div class="b-text">'+(approved
    ?'Утвердил: '+esc(info.by||'администратор')+' · '+esc(info.at||'')+'. Дальнейшие правки фиксируются как изменения утверждённого графика.'
-   :'Смены рассчитаны продолжением цикла 14 дней (3·2·2·3·2·2) от декабрьских дат обеих команд. '+(can('editSchedule')?'Кликните по ячейке: время смены из списка 7:00–15:00 или своё — только этот день или все будущие смены этого сотрудника; отпуск, off, замена. Утверждает месяц администратор.':'Менять график и время могут администратор и модератор, утверждает — администратор.'))+'</div></div>'+
+   :'Смены рассчитаны продолжением цикла 14 дней (3·2·2·3·2·2). '+(can('editSchedule')?'Кликните по ячейке: время смены из списка 7:00–15:00 или своё — только этот день или все будущие смены этого сотрудника; отпуск, off, замена. Утверждает месяц администратор.':'Менять график и время могут администратор и модератор, утверждает — администратор.'))+'</div></div>'+
   (approved
    ?(can('approve')?'<button class="btn btn-ghost" data-bact="unapprove"><span class="ic">'+ic('undo')+'</span>Вернуть в прогноз</button>':'')
    :'<span class="sw-wrap"><button class="switch" role="switch" data-bact="forecast" aria-checked="'+DB.prefs.forecast+'" aria-label="Показывать прогноз"></button>Прогноз</span>'+
@@ -1041,7 +1086,7 @@ function cellHTML(e,d){
   shown=statusFilter==='swap'?!!inf.swap:statusFilter==='rest'?(inf.v===null||inf.v==='r'):inf.v===statusFilter;
  }
  if(!shown)cls.push('dim');
- let aria=e.name+', '+d+' '+MGEN[month]+': '+labelOf(inf.v,inf.t);
+ let aria=e.name+', '+d+' '+MGEN[month]+': '+labelOf(inf.v,inf.t)+(td?' (сегодня)':'');
  if(inf.swap&&inf.swap.for)aria+=' — замена за '+EBI(inf.swap.for).name;
  if(inf.swap&&inf.swap.by)aria+=' — смена передана '+EBI(inf.swap.by).name;
  return'<td class="'+(we?'wecol':'')+(td?' todaycol':'')+'"><button class="'+cls.join(' ')+'" data-emp="'+e.id+'" data-d="'+d+'" aria-label="'+esc(aria)+'">'+inner+'</button></td>';
@@ -1110,11 +1155,11 @@ function renderFoot(){
  const low=cov.filter(c=>c.n<DB.prefs.norm),mn=Math.min(...cov.map(c=>c.n));
  const custom=Object.keys(DB.overrides).filter(k=>{const en=DB.overrides[k];return en.v==='w'&&en.t!=null&&!isPreset(en.t);}).length;
  const rules=Object.keys(DB.timeRules).reduce((a,k)=>a+DB.timeRules[k].length,0);
- const aD=anchorDay(lastView.days);
+ const aD=anchorDay(lastView.days),hasToday=(year===TY&&month===TM&&lastView.days.includes(TD));
  let s=(low.length
   ?'Ниже нормы '+DB.prefs.norm+': <b class="insight-bad">'+low.length+' дн.</b> · минимум '+mn+' чел. ('+low[0].d+' '+MGEN[month]+')'
   :'<b class="insight-ok">Все дни не ниже нормы '+DB.prefs.norm+'</b> · минимум '+mn+' чел. на смене');
- s+=' · первой идёт команда, работающая '+((year===TY&&month===TM&&lastView.days.includes(TD))?'сегодня':aD+' '+MGEN[month]);
+ s+=' · первой идёт команда, работающая '+(hasToday?'сегодня, '+TD+' '+MGEN[TM]:aD+' '+MGEN[month]);
  if(custom)s+=' · ячеек со своим временем: <b>'+custom+'</b>';
  if(rules)s+=' · правил «с даты и далее»: <b>'+rules+'</b>';
  if(timeFilter.size)s+=' · фильтр времени: <b>'+[...timeFilter].map(x=>x==='custom'?'своё':fmtT(x)).join(', ')+'</b>';
@@ -1126,7 +1171,7 @@ function scrollToToday(){if(!(year===TY&&month===TM))return;const th=$('mx').que
  sc.scrollTo({left:Math.max(0,th.offsetLeft-(sc.clientWidth-nw)/2),behavior:reduced?'auto':'smooth'});}
 function updateSx(){$('gridScroll').classList.toggle('sx',$('gridScroll').scrollLeft>2);}
 
-/* ================= FILTER POP (ВРЕМЯ) ================= */
+/* ================= FILTER POP ================= */
 function openFilterPop(rect){
  closeEditor();closeRole();closePwd();closeTime();closeViews();
  filterCtx={rect};renderFilterPop();placePop($('filterPop'),rect);
@@ -1172,11 +1217,11 @@ function yearData(y){
 }
 function renderYear(){
  const y=yearTab,data=yearData(y);
- $('yearSeg').innerHTML=YEARS.map(yy=>'<button class="seg-btn'+(yy===y?' on':'')+'" data-y="'+yy+'">'+yy+(yy===2027?' · прогноз':' · факт')+'</button>').join('');
- $('yrCards').innerHTML=YEARS.map(yy=>{const d=yearData(yy);
-  return'<button class="ycard'+(yy===y?' on':'')+'" data-yc="'+yy+'"><div class="y">'+yy+'</div><div class="v">'+d.shifts+'</div><div class="s">'+d.hours.toLocaleString('ru-RU')+' ч · '+d.cov.length+' дн</div><span class="tag '+(yy===2027?'fc':'ok')+'">'+(yy===2027?'прогноз':'факт')+'</span></button>';}).join('');
+ $('yearSeg').innerHTML=YEARS.map(yy=>'<button class="seg-btn'+(yy===y?' on':'')+'" data-y="'+yy+'">'+yy+(HISTORY[mkey(yy,0)]?' · факт':' · прогноз')+'</button>').join('');
+ $('yrCards').innerHTML=YEARS.map(yy=>{const d=yearData(yy),isHist=!!HISTORY[mkey(yy,0)];
+  return'<button class="ycard'+(yy===y?' on':'')+'" data-yc="'+yy+'"><div class="y">'+yy+(yy===TY?' · текущий':'')+'</div><div class="v">'+d.shifts+'</div><div class="s">'+d.hours.toLocaleString('ru-RU')+' ч · '+d.cov.length+' дн</div><span class="tag '+(isHist?'ok':'fc')+'">'+(isHist?'факт':'прогноз')+'</span></button>';}).join('');
  document.querySelectorAll('#yearModeSeg .seg-btn').forEach(b=>b.classList.toggle('on',b.dataset.ym===yearMode));
- $('yearSub').textContent=y===2027?'прогноз-продолжение цикла 2/2/3':'12 месяцев фактических данных'+(y===2024?' · високосный год':'');
+ $('yearSub').textContent=HISTORY[mkey(y,0)]?'12 месяцев фактических данных'+(y===2024?' · високосный год':''):'прогноз-продолжение цикла 2/2/3';
  countUp($('ykShift'),data.shifts);$('ysShift').textContent=data.teams.psy.days+' смен Псайдаков · '+data.teams.ang.days+' Ангелов';
  countUp($('ykHour'),data.hours);
  countUp($('ykLow'),data.low);$('ysLow').textContent='норма '+DB.prefs.norm+' чел/день';
@@ -1209,7 +1254,7 @@ function renderYear(){
  }).join('');
  $('yrMonths').innerHTML=MN.map(m=>'<span>'+m.slice(0,3)+'</span>').join('');
  const tot=data.teams.psy.days+data.teams.ang.days;
- $('yearNote').innerHTML='Год закрыт на <b>'+tot+'/'+data.cov.length+'</b> дней · чел-смен: <b>'+data.shifts+'</b> · часов: <b>'+data.hours.toLocaleString('ru-RU')+'</b>. Первой в списке идёт команда, работающая '+((y===TY)?'сегодня, 9 декабря':'1 '+MGEN[0].toLowerCase()+' '+y)+'. '+(y===2027?'Прогноз продолжает декабрьский цикл; утверждённые месяцы отмечены как факт.':'Данные фактические по обеим командам за '+y+' год'+(y===2024?' (високосный, 366 дней)':'')+'.');
+ $('yearNote').innerHTML='Год закрыт на <b>'+tot+'/'+data.cov.length+'</b> дней · чел-смен: <b>'+data.shifts+'</b> · часов: <b>'+data.hours.toLocaleString('ru-RU')+'</b>. Первой в списке идёт команда, работающая '+(y===TY?'сегодня, '+TD+' '+MGEN[TM]:'1 января '+y)+'. '+(HISTORY[mkey(y,0)]?'Данные фактические по обеим командам за '+y+' год'+(y===2024?' (високосный, 366 дней)':'')+'.':'Прогноз продолжает цикл; утверждённые месяцы отмечены как факт.');
 }
 function exportYearCSV(){
  const y=yearTab,q=x=>{x=String(x);return/[;"\n]/.test(x)?'"'+x.replace(/"/g,'""')+'"':x;};
@@ -1264,7 +1309,7 @@ function openEditor(empId,d,anchor){
  const e=EBI(empId),key=empId+'|'+fiso(year,month,d),inf=cellInfo(e,year,month,d);
  editorCtx={empId,d,key,rect:anchor.getBoundingClientRect(),origT:inf.v==='w'?inf.t:null,pendingT:null};
  const cur=inf.v,st=monthStatus(mkey(year,month));
- const badges=(inf.forecast?'<span class="badge badge-fc">прогноз</span>':'')+(inf.swap?'<span class="badge badge-swap">⇄ замена</span>':inf.edited?'<span class="badge badge-ed">правка</span>':'')+(cur==='o'?'<span class="badge badge-off">off</span>':'');
+ const badges=(isToday(year,month,d)?'<span class="badge badge-today">сегодня</span>':'')+(inf.forecast?'<span class="badge badge-fc">прогноз</span>':'')+(inf.swap?'<span class="badge badge-swap">⇄ замена</span>':inf.edited?'<span class="badge badge-ed">правка</span>':'')+(cur==='o'?'<span class="badge badge-off">off</span>':'');
  let info='';
  if(inf.swap&&inf.swap.for)info='<div class="p-hint" style="margin:0 0 8px;color:var(--info)">Выходит за '+esc(shortName(EBI(inf.swap.for).name))+' — у того день выходной.</div>';
  if(inf.swap&&inf.swap.by)info='<div class="p-hint" style="margin:0 0 8px;color:var(--info)">Смена передана '+esc(shortName(EBI(inf.swap.by).name))+'.</div>';
@@ -1393,7 +1438,7 @@ function renderTimePop(){
   const p=from.split('-'),t=empTime(e,+p[0],+p[1]-1,+p[2]);
   const opts=TIMES.map(x=>'<option value="'+x+'"'+(Math.abs(t-x)<1e-9?' selected':'')+'>'+fmtT(x)+'</option>').join('')+
    (isPreset(t)?'':'<option value="'+t+'" selected>'+fmtT(t)+' ✎</option>');
-  return'<div class="roster-row"><span class="dot hued '+TEAMS[e.team].cls+'" style="width:22px;height:22px;font-size:8.5px">'+initials(e.name)+'</span>'+
+  return'<div class="roster-row"><span class="dot hued '+TEAMS[e.team].cls+'" style="width:22px;height:22px;font-size:8.5px;display:grid;place-items:center;border-radius:50%">'+initials(e.name)+'</span>'+
    '<span class="rn">'+esc(shortName(e.name))+'<small>'+TEAMS[e.team].name+' · база '+fmtT(e.start)+'</small></span>'+
    '<select class="p-sel sm" data-rt="'+e.id+'" aria-label="Время '+esc(e.name)+'">'+opts+'</select>'+
    '<input class="p-inp sm" data-rtc="'+e.id+'" placeholder="своё" aria-label="Своё время '+esc(e.name)+'"></div>';
@@ -1428,6 +1473,7 @@ function saveView(){
 function applyView(i){
  const v=DB.views[i];if(!v)return;
  mode=v.mode;year=v.y;month=v.m;teamFilter=v.teamFilter||'all';
+ if(!MONTHS.some(([y,m])=>y===year&&m===month)){year=TY;month=TM;}
  const list=winsFor(mode,year,month);wi=Math.max(0,Math.min(v.wi||0,list.length-1));
  search=v.search||'';sort=v.sort||'name';
  timeFilter=new Set(v.timeFilter||[]);statusFilter=v.statusFilter||null;
@@ -1444,7 +1490,7 @@ function renderTeam(){
   let shifts=0;for(let d=1;d<=dim(year,month);d++)if(cellInfo(e,year,month,d).v==='w')shifts++;
   const t=empTime(e,TY,TM,TD),rules=(DB.timeRules[e.id]||[]).length;
   h+='<tr><td><b style="color:var(--ink);font-weight:700">'+esc(e.name)+'</b></td>'+
-   '<td><span class="teamtag" style="font-size:10.5px"><span class="tdot" style="background:'+TEAMS[e.team].dot+'"></span>'+TEAMS[e.team].name+'</span></td>'+
+   '<td><span class="teamtag" style="font-size:10.5px"><span class="tdot" style="background:'+TEAMS[e.team].dot+'"></span>'+TEAMS[e.team].name+(teamWorks(tm,TY,TM,TD)?' <span class="live">сегодня</span>':'')+'</span></td>'+
    '<td><span class="sr-time hued '+timeClass(t)+'">'+fmtT(t)+'</span>'+(rules?'<div style="font:600 9.5px var(--fb);color:var(--warn);margin-top:4px">правил: '+rules+'</div>':'')+(can('editTimes')?'<button class="mini-btn" data-act="time" data-emp="'+e.id+'" style="margin-top:5px"><span class="ic" style="width:11px;height:11px">'+ic('clock')+'</span>изменить</button>':'')+'</td>'+
    '<td class="pos-cell" data-pos="'+e.id+'"><span class="pos-tx">'+esc(e.pos)+'</span>'+(can('editPosition')?'<button class="mini-btn" data-act="editpos" data-emp="'+e.id+'" style="margin-top:5px"><span class="ic" style="width:12px;height:12px">'+ic('pencil')+'</span>Изменить</button>':'')+'</td>'+
    '<td>'+e.roles.map(r=>'<span class="role-chip">'+esc(r)+(can('editRoles')?'<button data-act="delrole" data-emp="'+e.id+'" data-role="'+esc(r)+'" aria-label="Убрать роль"><span class="ic" style="width:10px;height:10px">'+ic('x')+'</span></button>':'')+'</span>').join('')+
@@ -1552,7 +1598,7 @@ function renderDrawer(){
  const nowIdx=cycleIdx(TY,TM,TD),rules=DB.timeRules[e.id]||[];
  let cy='<div class="cycle">';
  for(let p=0;p<14;p++){const w=UNITS[e.team][p];cy+='<span class="cy'+(w?' work hued '+TEAMS[e.team].cls:'')+(p===nowIdx?' now':'')+'" title="День '+(p+1)+' цикла: '+(w?'смена':'выходной')+'"><b>'+(w?'Р':'В')+'</b><small>'+(p+1)+'</small></span>';}
- cy+='</div><div class="cy-cap">Цикл команды 14 дней: 3 рабочих · 2 выходных · 2 рабочих · 3 выходных · 2 рабочих · 2 выходных. Сегодня — день '+(nowIdx+1)+' ('+(UNITS[e.team][nowIdx]?'смена':'выходной')+').</div>';
+ cy+='</div><div class="cy-cap">Цикл команды 14 дней: 3 рабочих · 2 выходных · 2 рабочих · 3 выходных · 2 рабочих · 2 выходных. Сегодня ('+TD+' '+MGEN[TM]+') — день '+(nowIdx+1)+' ('+(UNITS[e.team][nowIdx]?'смена':'выходной')+').</div>';
  let cal='<div class="d-cal"><div class="mc-w">'+WD.map(w=>'<span>'+w+'</span>').join('')+'</div><div class="mc-g">';
  for(let i=0;i<wdI(year,month,1);i++)cal+='<span class="mc-d mc-b"></span>';
  for(let d=1;d<=D;d++){const inf=cellInfo(e,year,month,d);let cls='mc-d',val='·';
@@ -1570,9 +1616,9 @@ function renderDrawer(){
  const tKeys=Object.keys(tset).sort((a,b)=>tset[b]-tset[a]);
  const vacHtml=vacs.length?vacs.map(v=>{const[a,b]=[v.from,v.to].map(x=>x.split('-').map(Number));const n=Math.round((Date.UTC(b[0],b[1]-1,b[2])-Date.UTC(a[0],a[1]-1,a[2]))/864e5)+1;return'Отпуск: '+a[2]+'–'+b[2]+' '+MGEN[a[1]-1]+' '+a[0]+' · '+n+' дн.';}).join('<br>'):'Отпуск не запланирован';
  const rulesHtml=rules.length?rules.map(r=>'с '+r.from.split('-').reverse().join('.')+' → '+fmtT(r.t)).join('<br>'):'нет — действует базовое время';
- $('drawerBody').innerHTML='<div class="d-head"><span class="d-ava hued '+TEAMS[e.team].cls+'">'+initials(e.name)+'</span><div style="min-width:0"><div class="d-name">'+esc(e.name)+'</div><div class="d-role">'+TEAMS[e.team].name+' · график 2/2/3</div></div><button class="btn icon-btn d-close" data-dact="close" aria-label="Закрыть"><span class="ic">'+ic('x')+'</span></button></div>'+
+ $('drawerBody').innerHTML='<div class="d-head"><span class="d-ava hued '+TEAMS[e.team].cls+'">'+initials(e.name)+'</span><div style="min-width:0"><div class="d-name">'+esc(e.name)+'</div><div class="d-role">'+TEAMS[e.team].name+' · график 2/2/3'+(teamWorks(e.team,TY,TM,TD)?' · сегодня смена':' · сегодня выходной')+'</div></div><button class="btn icon-btn d-close" data-dact="close" aria-label="Закрыть"><span class="ic">'+ic('x')+'</span></button></div>'+
   '<div class="badges"><span class="badge" style="border-color:'+TEAMS[e.team].dot+'66;color:'+TEAMS[e.team].dot+'">'+TEAMS[e.team].name+'</span><span class="badge">смена 12 часов</span><span class="badge">обычно с '+fmtT(empTime(e,TY,TM,TD))+'</span><span class="badge">база '+fmtT(e.start)+'</span>'+(st==='forecast'?'<span class="badge badge-fc">месяц-прогноз</span>':st==='approved'?'<span class="badge badge-ok">утверждён</span>':'<span class="badge badge-ok">факт</span>')+(can('editTimes')?'<button class="mini-btn" data-dact="time"><span class="ic" style="width:11px;height:11px">'+ic('clock')+'</span>время</button>':'')+'</div>'+
-  '<div class="d-pattern">Команда работает по циклу 2/2/3 (14 дней). 2023–2026 — фактические даты, 2027 — продолжение цикла. Время смены индивидуально; правка «с даты и далее» меняет только этого сотрудника.</div>'+cy+
+  '<div class="d-pattern">Команда работает по циклу 2/2/3 (14 дней). 2023–2026 — фактические даты, далее — продолжение цикла. Время смены индивидуально; правка «с даты и далее» меняет только этого сотрудника.</div>'+cy+
   '<div class="d-sec">Должность'+(can('editPosition')?' <button class="mini-btn" data-dact="editpos" style="margin-left:6px"><span class="ic" style="width:11px;height:11px">'+ic('pencil')+'</span>изменить</button>':'')+'</div><div style="font:600 12.5px/1.5 var(--fb);color:var(--ink)">'+esc(e.pos)+'</div>'+
   '<div class="d-sec">Роли</div><div>'+e.roles.map(r=>'<span class="role-chip">'+esc(r)+(can('editRoles')?'<button data-dact="delrole" data-role="'+esc(r)+'" aria-label="Убрать роль"><span class="ic" style="width:10px;height:10px">'+ic('x')+'</span></button>':'')+'</span>').join('')+(can('editRoles')?'<button class="role-add" data-dact="addrole">+ роль</button>':'')+'</div>'+
   '<div class="d-sec">Правила времени</div><div class="d-vac none">'+rulesHtml+'</div>'+
@@ -1590,7 +1636,7 @@ function renderDrawer(){
   '<div class="d-sec">Ближайшие смены</div><div class="d-list">'+
   (ns.length?ns.map(x=>'<div class="shift-row"><span class="sr-date">'+WDF[(x.dt.getDay()+6)%7]+', '+x.dt.getDate()+' '+MGEN[x.dt.getMonth()]+'</span>'+(x.today?'<span class="badge badge-today">сегодня</span>':'')+(x.fc?'<span class="badge badge-fc">прогноз</span>':'')+(x.sw?'<span class="badge badge-swap">⇄</span>':'')+'<span class="sr-time hued '+timeClass(x.t)+'">'+rangeT(x.t)+'</span></div>').join(''):'<div class="d-vac none">Смен в ближайшие 45 дней нет.</div>')+'</div>'+
   '<div class="d-sec">Отпуск</div><div class="d-vac'+(vacs.length?'':' none')+'">'+vacHtml+'</div>'+
-  '<div class="d-actions"><button class="btn btn-primary" data-dact="team"><span class="ic" data-ic="target"></span>Команда '+TEAMS[e.team].name+' в графике</button><button class="btn btn-ghost" data-dact="close">Закрыть</button></div>';
+  '<div class="d-actions"><button class="btn btn-primary" data-dact="team"><span class="ic">'+ic('target')+'</span>Команда '+TEAMS[e.team].name+' в графике</button><button class="btn btn-ghost" data-dact="close">Закрыть</button></div>';
 }
 function openDrawer(id){closePops();drawerEmp=id;lastFocus=document.activeElement;renderDrawer();$('drawer').classList.add('open');$('scrim').classList.add('show');document.body.classList.add('lock');const c=$('drawerBody').querySelector('.d-close');if(c)c.focus();}
 function closeDrawer(){if(!drawerEmp)return;drawerEmp=null;$('drawer').classList.remove('open');$('scrim').classList.remove('show');document.body.classList.remove('lock');if(lastFocus&&lastFocus.isConnected)lastFocus.focus();}
@@ -1647,7 +1693,6 @@ function bind(){
  $('logoutBtn').addEventListener('click',()=>{log('login','Выход из системы');session=null;try{localStorage.removeItem(SKEY);}catch(x){}closeDrawer();closePops();showLogin();});
  $('tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(b)switchTab(b.dataset.tab);});
  $('mobTabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(b)switchTab(b.dataset.tab);});
- /* controls */
  $('prevBtn').addEventListener('click',()=>step(-1));
  $('nextBtn').addEventListener('click',()=>step(1));
  $('todayBtn').addEventListener('click',goToday);
@@ -1672,7 +1717,6 @@ function bind(){
   else if(act==='approve'){if(can('approve'))approveMonth();else denied();}
   else if(act==='unapprove'){if(can('approve'))unapproveMonth();else denied();}
  });
- /* legend: unified time filter + status filters */
  $('legendRow').addEventListener('click',e=>{
   const tf=e.target.closest('[data-tf]');
   if(tf){filterCtx?closeFilter():openFilterPop(tf.getBoundingClientRect());return;}
@@ -1680,7 +1724,6 @@ function bind(){
   const b=e.target.closest('[data-h]');
   if(b){const k=b.dataset.h;statusFilter=statusFilter===k?null:k;if(statusFilter)timeFilter.clear();renderAll();}
  });
- /* filter pop */
  $('filterPop').addEventListener('change',e=>{
   const cb=e.target.closest('[data-ft]');if(!cb)return;
   const raw=cb.dataset.ft;
@@ -1691,7 +1734,6 @@ function bind(){
   if(b.dataset.fact==='clear'){timeFilter.clear();statusFilter=null;renderAll();renderFilterPop();placePop($('filterPop'),filterCtx.rect);}
   else closeFilter();
  });
- /* matrix */
  const mx=$('mx');
  mx.addEventListener('click',e=>{
   const c=e.target.closest('button.cell');if(c){openEditor(c.dataset.emp,+c.dataset.d,c);return;}
@@ -1731,13 +1773,12 @@ function bind(){
   dragId=null;});
  mx.addEventListener('dragend',()=>{dragId=null;mx.querySelectorAll('.drop-hint').forEach(x=>x.classList.remove('drop-hint'));});
  $('gridScroll').addEventListener('scroll',()=>{updateSx();hideTip();closeEditor();},{passive:true});
- /* editor */
  $('editor').addEventListener('click',e=>{
   const tb=e.target.closest('[data-t]');
   if(tb&&editorCtx){setPendingTime(+tb.dataset.t);return;}
   const sc=e.target.closest('[data-scope]');
   if(sc&&editorCtx){
-   const s=sc.dataset.s;
+   const s=sc.dataset.scope;
    if(s==='cancel'){clearPending();return;}
    if(editorCtx.pendingT==null)return;
    applyTime(editorCtx.pendingT,s);return;
@@ -1755,7 +1796,6 @@ function bind(){
   }
  });
  $('editor').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='edCustom'){e.preventDefault();const t=parseT(e.target.value);if(t===null){toast('warn','Формат времени: 6:30 или 16.');return;}setPendingTime(t);}});
- /* roster time pop */
  $('timePop').addEventListener('change',e=>{
   if(e.target.id==='ruleFrom'&&timeCtx){
    const v=e.target.value;
@@ -1774,7 +1814,6 @@ function bind(){
    applyRosterTime(inp.dataset.rtc,t);
   }
  });
- /* views */
  $('viewsPop').addEventListener('click',e=>{
   if(e.target.closest('[data-vact="save"]')){saveView();return;}
   const ap=e.target.closest('[data-vapply]');if(ap){applyView(+ap.dataset.vapply);return;}
@@ -1783,7 +1822,6 @@ function bind(){
    toast('info','Вид «'+esc(rm.name)+'» удалён',()=>{DB.views.splice(i,0,rm);saveDB();renderViewsList();renderControls();});}
  });
  $('viewsPop').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='viewName'){e.preventDefault();saveView();}});
- /* year */
  $('yearSeg').addEventListener('click',e=>{const b=e.target.closest('.seg-btn');if(b){yearTab=+b.dataset.y;renderYear();}});
  $('yrCards').addEventListener('click',e=>{const b=e.target.closest('.ycard');if(b){yearTab=+b.dataset.yc;renderYear();}});
  $('yearModeSeg').addEventListener('click',e=>{const b=e.target.closest('.seg-btn');if(b){yearMode=b.dataset.ym;renderYear();}});
@@ -1798,7 +1836,6 @@ function bind(){
   const nb=e.target.closest('button[data-yemp]');
   if(nb&&nb.dataset.yemp)openDrawer(nb.dataset.yemp);
  });
- /* team */
  $('teamTable').addEventListener('click',e=>{
   const b=e.target.closest('[data-act]');if(!b)return;
   const act=b.dataset.act,id=b.dataset.emp;
@@ -1821,7 +1858,6 @@ function bind(){
   toggleRole(roleCtx.empId,v,true);
  });
  $('rolePop').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='newRole'){e.preventDefault();const v=e.target.value.trim();if(v&&roleCtx)toggleRole(roleCtx.empId,v,true);}});
- /* users */
  $('nuAdd').addEventListener('click',addUser);
  $('usersTable').addEventListener('change',e=>{
   const sel=e.target.closest('[data-urole]');if(!sel)return;
@@ -1850,9 +1886,7 @@ function bind(){
   toast('ok','Пароль пользователя '+esc(u.login)+' обновлён');
  });
  $('pwdPop').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='pwdNew'){e.preventDefault();const b=$('pwdPop').querySelector('[data-pact="save"]');if(b)b.click();}});
- /* journal */
  $('jClear').addEventListener('click',()=>{const snap=DB.log.slice();DB.log=[];log('user','Журнал очищен');saveDB();renderJournal();toast('warn','Журнал очищен',()=>{DB.log=snap;saveDB();renderJournal();});});
- /* drawer */
  $('drawer').addEventListener('click',e=>{
   const b=e.target.closest('[data-dact]');if(!b)return;
   const act=b.dataset.dact,id=drawerEmp;
@@ -1865,7 +1899,6 @@ function bind(){
    toast('info','Фильтр: команда '+TEAMS[teamFilter].name,()=>{teamFilter=prev;renderAll();});}
  });
  $('scrim').addEventListener('click',closeDrawer);
- /* global */
  document.addEventListener('pointerdown',e=>{
   if(editorCtx&&!$('editor').contains(e.target)&&!e.target.closest('button.cell'))closeEditor();
   if(roleCtx&&!$('rolePop').contains(e.target)&&!e.target.closest('[data-act="addrole"],[data-dact="addrole"]'))closeRole();
@@ -1877,6 +1910,8 @@ function bind(){
  document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(editorCtx)closeEditor();else if(roleCtx)closeRole();else if(pwdCtx)closePwd();else if(timeCtx)closeTime();else if(filterCtx)closeFilter();else if(viewsOpen)closeViews();else if(drawerEmp)closeDrawer();}});
  window.addEventListener('scroll',()=>{hideTip();closeEditor();closeViews();closeTime();closeFilter();},{passive:true});
  window.addEventListener('resize',()=>{hideTip();closePops();});
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)tickDate();});
+ window.addEventListener('focus',tickDate);
 }
 
 /* ================= INIT ================= */
@@ -1887,8 +1922,9 @@ if(!DB.timeRules||typeof DB.timeRules!=='object')DB.timeRules={};
 EMP_SEED.forEach(s=>{const e=DB.employees.find(x=>x.id===s.id);if(e&&e.start==null)e.start=s.start;});
 if(!DB.customOrder||DB.customOrder.length!==DB.employees.length)DB.customOrder=DB.employees.map(e=>e.id);
 session=loadSess();
-$('topTodayLabel').textContent='сегодня · '+WD[wdI(TY,TM,TD)]+', '+TD+' дек '+TY;
 bind();
+updateDateUI();
+setInterval(tickDate,30000);
 if(session)enterApp();else showLogin();
 })();
 </script>
